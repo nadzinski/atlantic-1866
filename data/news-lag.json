@@ -705,7 +705,7 @@
 {
 "date": "1866-07-18",
 "age_days": 11,
-"carrier_voyage_id": null,
+"carrier_voyage_id": "V-pereire-660705-fd6726",
 "via": "steamer",
 "news_date": "1866-07-07",
 "carrier": "Pereire",
@@ -1391,7 +1391,7 @@
 {
 "date": "1866-05-02",
 "age_days": 11,
-"carrier_voyage_id": "V-city-of-new-york-660421-5d3e5d",
+"carrier_voyage_id": "V-city-of-new-york-660502-f5149b",
 "via": "steamer",
 "news_date": "1866-04-21",
 "carrier": "City of New York",
@@ -1400,7 +1400,7 @@
 {
 "date": "1866-05-03",
 "age_days": 12,
-"carrier_voyage_id": "V-city-of-new-york-660421-5d3e5d",
+"carrier_voyage_id": "V-city-of-new-york-660502-f5149b",
 "via": "steamer",
 "news_date": "1866-04-21",
 "carrier": "City of New York",
@@ -1409,7 +1409,7 @@
 {
 "date": "1866-05-04",
 "age_days": 13,
-"carrier_voyage_id": "V-city-of-new-york-660421-5d3e5d",
+"carrier_voyage_id": "V-city-of-new-york-660502-f5149b",
 "via": "steamer",
 "news_date": "1866-04-21",
 "carrier": "City of New York",
@@ -1418,7 +1418,7 @@
 {
 "date": "1866-05-05",
 "age_days": 14,
-"carrier_voyage_id": "V-city-of-new-york-660421-5d3e5d",
+"carrier_voyage_id": "V-city-of-new-york-660502-f5149b",
 "via": "steamer",
 "news_date": "1866-04-21",
 "carrier": "City of New York",
@@ -1427,7 +1427,7 @@
 {
 "date": "1866-05-06",
 "age_days": 15,
-"carrier_voyage_id": "V-city-of-new-york-660421-5d3e5d",
+"carrier_voyage_id": "V-city-of-new-york-660502-f5149b",
 "via": "steamer",
 "news_date": "1866-04-21",
 "carrier": "City of New York",
@@ -1634,7 +1634,7 @@
 {
 "date": "1866-05-29",
 "age_days": 10,
-"carrier_voyage_id": "V-city-of-paris-660518-8e5e14",
+"carrier_voyage_id": "V-city-of-paris-660529-7ddfcd",
 "via": "steamer",
 "news_date": "1866-05-19",
 "carrier": "City of Paris",
@@ -1643,7 +1643,7 @@
 {
 "date": "1866-05-30",
 "age_days": 11,
-"carrier_voyage_id": "V-city-of-paris-660518-8e5e14",
+"carrier_voyage_id": "V-city-of-paris-660529-7ddfcd",
 "via": "steamer",
 "news_date": "1866-05-19",
 "carrier": "City of Paris",
@@ -1652,7 +1652,7 @@
 {
 "date": "1866-05-31",
 "age_days": 12,
-"carrier_voyage_id": "V-city-of-paris-660518-8e5e14",
+"carrier_voyage_id": "V-city-of-paris-660529-7ddfcd",
 "via": "steamer",
 "news_date": "1866-05-19",
 "carrier": "City of Paris",
@@ -1760,7 +1760,7 @@
 {
 "date": "1866-06-12",
 "age_days": 10,
-"carrier_voyage_id": null,
+"carrier_voyage_id": "V-pereire-660531-a29d69",
 "via": "steamer",
 "news_date": "1866-06-02",
 "carrier": "Pereire",
@@ -1769,7 +1769,7 @@
 {
 "date": "1866-06-13",
 "age_days": 11,
-"carrier_voyage_id": null,
+"carrier_voyage_id": "V-pereire-660531-a29d69",
 "via": "steamer",
 "news_date": "1866-06-02",
 "carrier": "Pereire",
@@ -1778,7 +1778,7 @@
 {
 "date": "1866-06-14",
 "age_days": 12,
-"carrier_voyage_id": null,
+"carrier_voyage_id": "V-pereire-660531-a29d69",
 "via": "steamer",
 "news_date": "1866-06-02",
 "carrier": "Pereire",
@@ -2760,75 +2760,75 @@
 "liverpool": [
 {
 "date": "1866-05-01",
-"age_days": null,
+"age_days": 13,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "steamer",
+"news_date": "1866-04-18",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-05-01 p10-c5"
 },
 {
 "date": "1866-05-02",
-"age_days": null,
+"age_days": 11,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "steamer",
+"news_date": "1866-04-21",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-05-02 p05-c3"
 },
 {
 "date": "1866-05-03",
 "age_days": 12,
-"carrier_voyage_id": "V-city-of-new-york-660421-5d3e5d",
+"carrier_voyage_id": null,
 "via": "steamer",
 "news_date": "1866-04-21",
-"carrier": "City of New York",
-"source": "arrival herald:Lc1a8adb4d1245391"
+"carrier": null,
+"source": "Liverpool ldp 1866-05-02 p05-c3"
 },
 {
 "date": "1866-05-04",
 "age_days": 13,
-"carrier_voyage_id": "V-city-of-new-york-660421-5d3e5d",
+"carrier_voyage_id": null,
 "via": "steamer",
 "news_date": "1866-04-21",
-"carrier": "City of New York",
-"source": "arrival herald:Lc1a8adb4d1245391"
+"carrier": null,
+"source": "Liverpool ldp 1866-05-02 p05-c3"
 },
 {
 "date": "1866-05-05",
 "age_days": 14,
-"carrier_voyage_id": "V-city-of-new-york-660421-5d3e5d",
+"carrier_voyage_id": null,
 "via": "steamer",
 "news_date": "1866-04-21",
-"carrier": "City of New York",
-"source": "arrival herald:Lc1a8adb4d1245391"
+"carrier": null,
+"source": "Liverpool ldp 1866-05-02 p05-c3"
 },
 {
 "date": "1866-05-06",
 "age_days": 15,
-"carrier_voyage_id": "V-city-of-new-york-660421-5d3e5d",
+"carrier_voyage_id": null,
 "via": "steamer",
 "news_date": "1866-04-21",
-"carrier": "City of New York",
-"source": "arrival herald:Lc1a8adb4d1245391"
+"carrier": null,
+"source": "Liverpool ldp 1866-05-02 p05-c3"
 },
 {
 "date": "1866-05-07",
-"age_days": 16,
-"carrier_voyage_id": "V-city-of-new-york-660421-5d3e5d",
+"age_days": 11,
+"carrier_voyage_id": "V-asia-660425-897694",
 "via": "steamer",
-"news_date": "1866-04-21",
-"carrier": "City of New York",
-"source": "arrival herald:Lc1a8adb4d1245391"
+"news_date": "1866-04-26",
+"carrier": "Asia",
+"source": "Liverpool ldp 1866-05-07 p05-c5"
 },
 {
 "date": "1866-05-08",
-"age_days": 17,
-"carrier_voyage_id": "V-city-of-new-york-660421-5d3e5d",
+"age_days": 10,
+"carrier_voyage_id": "V-city-of-boston-660428-a9c5f3x",
 "via": "steamer",
-"news_date": "1866-04-21",
-"carrier": "City of New York",
-"source": "arrival herald:Lc1a8adb4d1245391"
+"news_date": "1866-04-28",
+"carrier": "City of Boston",
+"source": "Liverpool ldp 1866-05-08 p08-c3"
 },
 {
 "date": "1866-05-09",
@@ -2837,7 +2837,7 @@
 "via": "steamer",
 "news_date": "1866-04-28",
 "carrier": "City of Boston",
-"source": "arrival herald:L2f1a1986ff61200c"
+"source": "Liverpool ldp 1866-05-08 p08-c3"
 },
 {
 "date": "1866-05-10",
@@ -2846,7 +2846,7 @@
 "via": "steamer",
 "news_date": "1866-04-28",
 "carrier": "City of Boston",
-"source": "arrival herald:L2f1a1986ff61200c"
+"source": "Liverpool ldp 1866-05-08 p08-c3"
 },
 {
 "date": "1866-05-11",
@@ -2855,7 +2855,7 @@
 "via": "steamer",
 "news_date": "1866-04-28",
 "carrier": "City of Boston",
-"source": "arrival herald:L2f1a1986ff61200c"
+"source": "Liverpool ldp 1866-05-08 p08-c3"
 },
 {
 "date": "1866-05-12",
@@ -2864,7 +2864,7 @@
 "via": "steamer",
 "news_date": "1866-05-02",
 "carrier": "Persia",
-"source": "arrival herald:L43c644831a71b032"
+"source": "Liverpool ldp 1866-05-12 p04-c3"
 },
 {
 "date": "1866-05-13",
@@ -2873,7 +2873,7 @@
 "via": "steamer",
 "news_date": "1866-05-02",
 "carrier": "Persia",
-"source": "arrival herald:L43c644831a71b032"
+"source": "Liverpool ldp 1866-05-12 p04-c3"
 },
 {
 "date": "1866-05-14",
@@ -2882,7 +2882,7 @@
 "via": "steamer",
 "news_date": "1866-05-02",
 "carrier": "Persia",
-"source": "arrival herald:L43c644831a71b032"
+"source": "Liverpool ldp 1866-05-12 p04-c3"
 },
 {
 "date": "1866-05-15",
@@ -2891,97 +2891,97 @@
 "via": "steamer",
 "news_date": "1866-05-02",
 "carrier": "Persia",
-"source": "arrival herald:L43c644831a71b032"
+"source": "Liverpool ldp 1866-05-12 p04-c3"
 },
 {
 "date": "1866-05-16",
 "age_days": 11,
-"carrier_voyage_id": "V-city-of-london-660504-9c57ff",
+"carrier_voyage_id": "V-nova-scotian-660505-ff9943",
 "via": "steamer",
 "news_date": "1866-05-05",
-"carrier": "City of London",
-"source": "arrival herald:Le3e1c9510ba07d1d"
+"carrier": "Nova Scotian",
+"source": "Liverpool ldp 1866-05-16 p05-c3"
 },
 {
 "date": "1866-05-17",
 "age_days": 12,
-"carrier_voyage_id": "V-city-of-london-660504-9c57ff",
+"carrier_voyage_id": "V-nova-scotian-660505-ff9943",
 "via": "steamer",
 "news_date": "1866-05-05",
-"carrier": "City of London",
-"source": "arrival herald:Le3e1c9510ba07d1d"
+"carrier": "Nova Scotian",
+"source": "Liverpool ldp 1866-05-16 p05-c3"
 },
 {
 "date": "1866-05-18",
 "age_days": 13,
-"carrier_voyage_id": "V-city-of-london-660504-9c57ff",
+"carrier_voyage_id": "V-nova-scotian-660505-ff9943",
 "via": "steamer",
 "news_date": "1866-05-05",
-"carrier": "City of London",
-"source": "arrival herald:Le3e1c9510ba07d1d"
+"carrier": "Nova Scotian",
+"source": "Liverpool ldp 1866-05-16 p05-c3"
 },
 {
 "date": "1866-05-19",
 "age_days": 14,
-"carrier_voyage_id": "V-city-of-london-660504-9c57ff",
+"carrier_voyage_id": "V-nova-scotian-660505-ff9943",
 "via": "steamer",
 "news_date": "1866-05-05",
-"carrier": "City of London",
-"source": "arrival herald:Le3e1c9510ba07d1d"
+"carrier": "Nova Scotian",
+"source": "Liverpool ldp 1866-05-16 p05-c3"
 },
 {
 "date": "1866-05-20",
 "age_days": 15,
-"carrier_voyage_id": "V-city-of-london-660504-9c57ff",
+"carrier_voyage_id": "V-nova-scotian-660505-ff9943",
 "via": "steamer",
 "news_date": "1866-05-05",
-"carrier": "City of London",
-"source": "arrival herald:Le3e1c9510ba07d1d"
+"carrier": "Nova Scotian",
+"source": "Liverpool ldp 1866-05-16 p05-c3"
 },
 {
 "date": "1866-05-21",
-"age_days": 16,
-"carrier_voyage_id": "V-city-of-london-660504-9c57ff",
+"age_days": 11,
+"carrier_voyage_id": "V-africa-660508-a82d71",
 "via": "steamer",
-"news_date": "1866-05-05",
-"carrier": "City of London",
-"source": "arrival herald:Le3e1c9510ba07d1d"
+"news_date": "1866-05-10",
+"carrier": "Africa",
+"source": "Liverpool ldp 1866-05-21 p04-c5"
 },
 {
 "date": "1866-05-22",
-"age_days": 17,
-"carrier_voyage_id": "V-city-of-london-660504-9c57ff",
+"age_days": 12,
+"carrier_voyage_id": "V-africa-660508-a82d71",
 "via": "steamer",
-"news_date": "1866-05-05",
-"carrier": "City of London",
-"source": "arrival herald:Le3e1c9510ba07d1d"
+"news_date": "1866-05-10",
+"carrier": "Africa",
+"source": "Liverpool ldp 1866-05-21 p04-c5"
 },
 {
 "date": "1866-05-23",
-"age_days": 18,
-"carrier_voyage_id": "V-city-of-london-660504-9c57ff",
+"age_days": 13,
+"carrier_voyage_id": "V-africa-660508-a82d71",
 "via": "steamer",
-"news_date": "1866-05-05",
-"carrier": "City of London",
-"source": "arrival herald:Le3e1c9510ba07d1d"
+"news_date": "1866-05-10",
+"carrier": "Africa",
+"source": "Liverpool ldp 1866-05-21 p04-c5"
 },
 {
 "date": "1866-05-24",
-"age_days": 19,
-"carrier_voyage_id": "V-city-of-london-660504-9c57ff",
+"age_days": 11,
+"carrier_voyage_id": "V-hibernian-660512-a67672",
 "via": "steamer",
-"news_date": "1866-05-05",
-"carrier": "City of London",
-"source": "arrival herald:Le3e1c9510ba07d1d"
+"news_date": "1866-05-13",
+"carrier": "Hibernian",
+"source": "Liverpool ljc 1866-05-24 p02-c3"
 },
 {
 "date": "1866-05-25",
-"age_days": 13,
-"carrier_voyage_id": "V-etna-660512-3dce24",
+"age_days": 12,
+"carrier_voyage_id": "V-hibernian-660512-a67672",
 "via": "steamer",
-"news_date": "1866-05-12",
-"carrier": "Etna",
-"source": "arrival herald:L9612a6cec862cf92"
+"news_date": "1866-05-13",
+"carrier": "Hibernian",
+"source": "Liverpool ljc 1866-05-24 p02-c3"
 },
 {
 "date": "1866-05-26",
@@ -2990,7 +2990,7 @@
 "via": "steamer",
 "news_date": "1866-05-16",
 "carrier": "Scotia",
-"source": "arrival herald:L19833fc3342c1001"
+"source": "Liverpool ldp 1866-05-26 p04-c3"
 },
 {
 "date": "1866-05-27",
@@ -2999,7 +2999,7 @@
 "via": "steamer",
 "news_date": "1866-05-16",
 "carrier": "Scotia",
-"source": "arrival herald:L19833fc3342c1001"
+"source": "Liverpool ldp 1866-05-26 p04-c3"
 },
 {
 "date": "1866-05-28",
@@ -3008,7 +3008,7 @@
 "via": "steamer",
 "news_date": "1866-05-16",
 "carrier": "Scotia",
-"source": "arrival herald:L19833fc3342c1001"
+"source": "Liverpool ldp 1866-05-26 p04-c3"
 },
 {
 "date": "1866-05-29",
@@ -3017,97 +3017,97 @@
 "via": "steamer",
 "news_date": "1866-05-16",
 "carrier": "Scotia",
-"source": "arrival herald:L19833fc3342c1001"
+"source": "Liverpool ldp 1866-05-26 p04-c3"
 },
 {
 "date": "1866-05-30",
 "age_days": 11,
-"carrier_voyage_id": "V-city-of-paris-660518-8e5e14",
+"carrier_voyage_id": "V-city-of-paris-660529-7ddfcd",
 "via": "steamer",
 "news_date": "1866-05-19",
 "carrier": "City of Paris",
-"source": "arrival lloyds:Lba8b441eaf0efac8"
+"source": "Liverpool ldp 1866-05-30 p04-c5"
 },
 {
 "date": "1866-05-31",
 "age_days": 12,
-"carrier_voyage_id": "V-city-of-paris-660518-8e5e14",
+"carrier_voyage_id": "V-city-of-paris-660529-7ddfcd",
 "via": "steamer",
 "news_date": "1866-05-19",
 "carrier": "City of Paris",
-"source": "arrival lloyds:Lba8b441eaf0efac8"
+"source": "Liverpool ldp 1866-05-30 p04-c5"
 },
 {
 "date": "1866-06-01",
 "age_days": 13,
-"carrier_voyage_id": "V-city-of-paris-660518-8e5e14",
+"carrier_voyage_id": "V-city-of-paris-660529-7ddfcd",
 "via": "steamer",
 "news_date": "1866-05-19",
 "carrier": "City of Paris",
-"source": "arrival lloyds:Lba8b441eaf0efac8"
+"source": "Liverpool ldp 1866-05-30 p04-c5"
 },
 {
 "date": "1866-06-02",
-"age_days": 14,
-"carrier_voyage_id": "V-city-of-paris-660518-8e5e14",
+"age_days": 9,
+"carrier_voyage_id": "V-china-660601-bdb9ec",
 "via": "steamer",
-"news_date": "1866-05-19",
-"carrier": "City of Paris",
-"source": "arrival lloyds:Lba8b441eaf0efac8"
+"news_date": "1866-05-24",
+"carrier": "China",
+"source": "Liverpool ldp 1866-06-02 p04-c3"
 },
 {
 "date": "1866-06-03",
-"age_days": 15,
-"carrier_voyage_id": "V-city-of-paris-660518-8e5e14",
+"age_days": 10,
+"carrier_voyage_id": "V-china-660601-bdb9ec",
 "via": "steamer",
-"news_date": "1866-05-19",
-"carrier": "City of Paris",
-"source": "arrival lloyds:Lba8b441eaf0efac8"
+"news_date": "1866-05-24",
+"carrier": "China",
+"source": "Liverpool ldp 1866-06-02 p04-c3"
 },
 {
 "date": "1866-06-04",
-"age_days": 12,
-"carrier_voyage_id": "V-tarifa-660523-322e99",
+"age_days": 11,
+"carrier_voyage_id": "V-china-660601-bdb9ec",
 "via": "steamer",
-"news_date": "1866-05-23",
-"carrier": "Tarifa",
-"source": "arrival herald:L928e0e63b585c6bf"
+"news_date": "1866-05-24",
+"carrier": "China",
+"source": "Liverpool ldp 1866-06-02 p04-c3"
 },
 {
 "date": "1866-06-05",
-"age_days": 13,
-"carrier_voyage_id": "V-tarifa-660523-322e99",
+"age_days": 10,
+"carrier_voyage_id": "V-moravian-660526-aff91d",
 "via": "steamer",
-"news_date": "1866-05-23",
-"carrier": "Tarifa",
-"source": "arrival herald:L928e0e63b585c6bf"
+"news_date": "1866-05-26",
+"carrier": "Moravian",
+"source": "Liverpool ldp 1866-06-05 p04-c5"
 },
 {
 "date": "1866-06-06",
 "age_days": 11,
-"carrier_voyage_id": "V-city-of-new-york-660526-26ae2f",
+"carrier_voyage_id": "V-moravian-660526-aff91d",
 "via": "steamer",
 "news_date": "1866-05-26",
-"carrier": "City of New York",
-"source": "arrival lloyds:Lf9b09b6d7f6f41ef"
+"carrier": "Moravian",
+"source": "Liverpool ldp 1866-06-05 p04-c5"
 },
 {
 "date": "1866-06-07",
 "age_days": 12,
-"carrier_voyage_id": "V-city-of-new-york-660526-26ae2f",
+"carrier_voyage_id": "V-moravian-660526-aff91d",
 "via": "steamer",
 "news_date": "1866-05-26",
-"carrier": "City of New York",
-"source": "arrival lloyds:Lf9b09b6d7f6f41ef"
+"carrier": "Moravian",
+"source": "Liverpool ldp 1866-06-05 p04-c5"
 },
 {
 "date": "1866-06-08",
 "age_days": 13,
-"carrier_voyage_id": "V-city-of-new-york-660526-26ae2f",
+"carrier_voyage_id": "V-moravian-660526-aff91d",
 "via": "steamer",
 "news_date": "1866-05-26",
-"carrier": "City of New York",
-"source": "arrival lloyds:Lf9b09b6d7f6f41ef"
+"carrier": "Moravian",
+"source": "Liverpool ldp 1866-06-05 p04-c5"
 },
 {
 "date": "1866-06-09",
@@ -3116,7 +3116,7 @@
 "via": "steamer",
 "news_date": "1866-05-30",
 "carrier": "Java",
-"source": "arrival herald:L536a62d2e1e6ea28"
+"source": "Liverpool ldp 1866-06-09 p04-c2"
 },
 {
 "date": "1866-06-10",
@@ -3125,7 +3125,7 @@
 "via": "steamer",
 "news_date": "1866-05-30",
 "carrier": "Java",
-"source": "arrival herald:L536a62d2e1e6ea28"
+"source": "Liverpool ldp 1866-06-09 p04-c2"
 },
 {
 "date": "1866-06-11",
@@ -3134,7 +3134,7 @@
 "via": "steamer",
 "news_date": "1866-05-30",
 "carrier": "Java",
-"source": "arrival herald:L536a62d2e1e6ea28"
+"source": "Liverpool ldp 1866-06-09 p04-c2"
 },
 {
 "date": "1866-06-12",
@@ -3143,7 +3143,7 @@
 "via": "steamer",
 "news_date": "1866-05-30",
 "carrier": "Java",
-"source": "arrival herald:L536a62d2e1e6ea28"
+"source": "Liverpool ldp 1866-06-09 p04-c2"
 },
 {
 "date": "1866-06-13",
@@ -3152,7 +3152,7 @@
 "via": "steamer",
 "news_date": "1866-06-02",
 "carrier": "City of Boston",
-"source": "arrival herald:L13461eeced888ee2"
+"source": "Liverpool ldp 1866-06-13 p05-c0"
 },
 {
 "date": "1866-06-14",
@@ -3161,7 +3161,7 @@
 "via": "steamer",
 "news_date": "1866-06-02",
 "carrier": "City of Boston",
-"source": "arrival herald:L13461eeced888ee2"
+"source": "Liverpool ldp 1866-06-13 p05-c0"
 },
 {
 "date": "1866-06-15",
@@ -3170,52 +3170,52 @@
 "via": "steamer",
 "news_date": "1866-06-02",
 "carrier": "City of Boston",
-"source": "arrival herald:L13461eeced888ee2"
+"source": "Liverpool ldp 1866-06-13 p05-c0"
 },
 {
 "date": "1866-06-16",
-"age_days": 14,
-"carrier_voyage_id": "V-city-of-boston-660602-41a7b6",
+"age_days": 9,
+"carrier_voyage_id": "V-cuba-660605-5e8c71",
 "via": "steamer",
-"news_date": "1866-06-02",
-"carrier": "City of Boston",
-"source": "arrival herald:L13461eeced888ee2"
+"news_date": "1866-06-07",
+"carrier": "Cuba",
+"source": "Liverpool ldp 1866-06-16 p05-c3"
 },
 {
 "date": "1866-06-17",
-"age_days": 15,
-"carrier_voyage_id": "V-city-of-boston-660602-41a7b6",
+"age_days": 10,
+"carrier_voyage_id": "V-cuba-660605-5e8c71",
 "via": "steamer",
-"news_date": "1866-06-02",
-"carrier": "City of Boston",
-"source": "arrival herald:L13461eeced888ee2"
+"news_date": "1866-06-07",
+"carrier": "Cuba",
+"source": "Liverpool ldp 1866-06-16 p05-c3"
 },
 {
 "date": "1866-06-18",
-"age_days": 16,
-"carrier_voyage_id": "V-city-of-boston-660602-41a7b6",
+"age_days": 11,
+"carrier_voyage_id": "V-cuba-660605-5e8c71",
 "via": "steamer",
-"news_date": "1866-06-02",
-"carrier": "City of Boston",
-"source": "arrival herald:L13461eeced888ee2"
+"news_date": "1866-06-07",
+"carrier": "Cuba",
+"source": "Liverpool ldp 1866-06-16 p05-c3"
 },
 {
 "date": "1866-06-19",
-"age_days": 13,
-"carrier_voyage_id": "V-aleppo-660606-6cf22e",
+"age_days": 12,
+"carrier_voyage_id": "V-cuba-660605-5e8c71",
 "via": "steamer",
-"news_date": "1866-06-06",
-"carrier": "Aleppo",
-"source": "arrival lloyds:L43ad281f911ae3bd"
+"news_date": "1866-06-07",
+"carrier": "Cuba",
+"source": "Liverpool ldp 1866-06-16 p05-c3"
 },
 {
 "date": "1866-06-20",
-"age_days": 14,
-"carrier_voyage_id": "V-aleppo-660606-6cf22e",
+"age_days": 13,
+"carrier_voyage_id": "V-cuba-660605-5e8c71",
 "via": "steamer",
-"news_date": "1866-06-06",
-"carrier": "Aleppo",
-"source": "arrival lloyds:L43ad281f911ae3bd"
+"news_date": "1866-06-07",
+"carrier": "Cuba",
+"source": "Liverpool ldp 1866-06-16 p05-c3"
 },
 {
 "date": "1866-06-21",
@@ -3224,7 +3224,7 @@
 "via": "steamer",
 "news_date": "1866-06-09",
 "carrier": "City of London",
-"source": "arrival herald:Le338483ce8ac72b8"
+"source": "Liverpool ldp 1866-06-21 p05-c0"
 },
 {
 "date": "1866-06-22",
@@ -3233,7 +3233,7 @@
 "via": "steamer",
 "news_date": "1866-06-09",
 "carrier": "City of London",
-"source": "arrival herald:Le338483ce8ac72b8"
+"source": "Liverpool ldp 1866-06-21 p05-c0"
 },
 {
 "date": "1866-06-23",
@@ -3242,7 +3242,7 @@
 "via": "steamer",
 "news_date": "1866-06-13",
 "carrier": "Persia",
-"source": "arrival herald:L1e3bd3ec220a9a3c"
+"source": "Liverpool ldp 1866-06-23 p05-c4"
 },
 {
 "date": "1866-06-24",
@@ -3251,7 +3251,7 @@
 "via": "steamer",
 "news_date": "1866-06-13",
 "carrier": "Persia",
-"source": "arrival herald:L1e3bd3ec220a9a3c"
+"source": "Liverpool ldp 1866-06-23 p05-c4"
 },
 {
 "date": "1866-06-25",
@@ -3260,97 +3260,97 @@
 "via": "steamer",
 "news_date": "1866-06-13",
 "carrier": "Persia",
-"source": "arrival herald:L1e3bd3ec220a9a3c"
+"source": "Liverpool ldp 1866-06-23 p05-c4"
 },
 {
 "date": "1866-06-26",
-"age_days": 13,
-"carrier_voyage_id": "V-persia-660613-674387",
+"age_days": 10,
+"carrier_voyage_id": "V-nova-scotian-660616-e58e38",
 "via": "steamer",
-"news_date": "1866-06-13",
-"carrier": "Persia",
-"source": "arrival herald:L1e3bd3ec220a9a3c"
+"news_date": "1866-06-16",
+"carrier": "Nova Scotian",
+"source": "Liverpool ldp 1866-06-26 p05-c4"
 },
 {
 "date": "1866-06-27",
-"age_days": 14,
-"carrier_voyage_id": "V-persia-660613-674387",
+"age_days": 11,
+"carrier_voyage_id": "V-nova-scotian-660616-e58e38",
 "via": "steamer",
-"news_date": "1866-06-13",
-"carrier": "Persia",
-"source": "arrival herald:L1e3bd3ec220a9a3c"
+"news_date": "1866-06-16",
+"carrier": "Nova Scotian",
+"source": "Liverpool ldp 1866-06-26 p05-c4"
 },
 {
 "date": "1866-06-28",
-"age_days": 15,
-"carrier_voyage_id": "V-persia-660613-674387",
+"age_days": 12,
+"carrier_voyage_id": "V-nova-scotian-660616-e58e38",
 "via": "steamer",
-"news_date": "1866-06-13",
-"carrier": "Persia",
-"source": "arrival herald:L1e3bd3ec220a9a3c"
+"news_date": "1866-06-16",
+"carrier": "Nova Scotian",
+"source": "Liverpool ldp 1866-06-26 p05-c4"
 },
 {
 "date": "1866-06-29",
-"age_days": 13,
-"carrier_voyage_id": "V-denmark-660616-6c6aee",
+"age_days": 12,
+"carrier_voyage_id": null,
 "via": "steamer",
-"news_date": "1866-06-16",
-"carrier": "Denmark",
-"source": "arrival herald:L5e1731ce59457d4a"
+"news_date": "1866-06-17",
+"carrier": null,
+"source": "Liverpool ldp 1866-06-29 p04-c5"
 },
 {
 "date": "1866-06-30",
-"age_days": 11,
-"carrier_voyage_id": "V-malta-660619-7a488d",
+"age_days": 13,
+"carrier_voyage_id": null,
 "via": "steamer",
-"news_date": "1866-06-19",
-"carrier": "Malta",
-"source": "arrival herald:L8072d4447843ceac"
+"news_date": "1866-06-17",
+"carrier": null,
+"source": "Liverpool ldp 1866-06-29 p04-c5"
 },
 {
 "date": "1866-07-01",
-"age_days": 12,
-"carrier_voyage_id": "V-malta-660619-7a488d",
+"age_days": 14,
+"carrier_voyage_id": null,
 "via": "steamer",
-"news_date": "1866-06-19",
-"carrier": "Malta",
-"source": "arrival herald:L8072d4447843ceac"
+"news_date": "1866-06-17",
+"carrier": null,
+"source": "Liverpool ldp 1866-06-29 p04-c5"
 },
 {
 "date": "1866-07-02",
 "age_days": 9,
-"carrier_voyage_id": "V-city-of-paris-660623-52a383",
+"carrier_voyage_id": "V-hibernian-660623-9f3299",
 "via": "steamer",
 "news_date": "1866-06-23",
-"carrier": "City of Paris",
-"source": "arrival herald:L582d1a203b367c03"
+"carrier": "Hibernian",
+"source": "Liverpool ldp 1866-07-02 p05-c2"
 },
 {
 "date": "1866-07-03",
 "age_days": 10,
-"carrier_voyage_id": "V-city-of-paris-660623-52a383",
+"carrier_voyage_id": "V-hibernian-660623-9f3299",
 "via": "steamer",
 "news_date": "1866-06-23",
-"carrier": "City of Paris",
-"source": "arrival herald:L582d1a203b367c03"
+"carrier": "Hibernian",
+"source": "Liverpool ldp 1866-07-02 p05-c2"
 },
 {
 "date": "1866-07-04",
 "age_days": 11,
-"carrier_voyage_id": "V-city-of-paris-660623-52a383",
+"carrier_voyage_id": "V-hibernian-660623-9f3299",
 "via": "steamer",
 "news_date": "1866-06-23",
-"carrier": "City of Paris",
-"source": "arrival herald:L582d1a203b367c03"
+"carrier": "Hibernian",
+"source": "Liverpool ldp 1866-07-02 p05-c2"
 },
 {
 "date": "1866-07-05",
 "age_days": 12,
-"carrier_voyage_id": "V-city-of-paris-660623-52a383",
+"carrier_voyage_id": "V-hibernian-660623-9f3299",
 "via": "steamer",
 "news_date": "1866-06-23",
-"carrier": "City of Paris",
-"source": "arrival herald:L582d1a203b367c03"
+"carrier": "Hibernian",
+"source": "Liverpool ldp 1866-07-02 p05-c2"
 },
 {
 "date": "1866-07-06",
@@ -3359,7 +3359,7 @@
 "via": "steamer",
 "news_date": "1866-06-27",
 "carrier": "Scotia",
-"source": "arrival lloyds:Lf69134e739fb76f7"
+"source": "Liverpool ldp 1866-07-06 p04-c4"
 },
 {
 "date": "1866-07-07",
@@ -3368,7 +3368,7 @@
 "via": "steamer",
 "news_date": "1866-06-27",
 "carrier": "Scotia",
-"source": "arrival lloyds:Lf69134e739fb76f7"
+"source": "Liverpool ldp 1866-07-06 p04-c4"
 },
 {
 "date": "1866-07-08",
@@ -3377,115 +3377,115 @@
 "via": "steamer",
 "news_date": "1866-06-27",
 "carrier": "Scotia",
-"source": "arrival lloyds:Lf69134e739fb76f7"
+"source": "Liverpool ldp 1866-07-06 p04-c4"
 },
 {
 "date": "1866-07-09",
-"age_days": 12,
-"carrier_voyage_id": "V-scotia-660626-6aed6d",
+"age_days": 9,
+"carrier_voyage_id": "V-peruvian-660630-a1560b",
 "via": "steamer",
-"news_date": "1866-06-27",
-"carrier": "Scotia",
-"source": "arrival lloyds:Lf69134e739fb76f7"
+"news_date": "1866-06-30",
+"carrier": "Peruvian",
+"source": "Liverpool ldp 1866-07-09 p05-c5"
 },
 {
 "date": "1866-07-10",
-"age_days": 13,
-"carrier_voyage_id": "V-scotia-660626-6aed6d",
+"age_days": 10,
+"carrier_voyage_id": "V-peruvian-660630-a1560b",
 "via": "steamer",
-"news_date": "1866-06-27",
-"carrier": "Scotia",
-"source": "arrival lloyds:Lf69134e739fb76f7"
+"news_date": "1866-06-30",
+"carrier": "Peruvian",
+"source": "Liverpool ldp 1866-07-09 p05-c5"
 },
 {
 "date": "1866-07-11",
-"age_days": 14,
-"carrier_voyage_id": "V-scotia-660626-6aed6d",
+"age_days": 11,
+"carrier_voyage_id": "V-peruvian-660630-a1560b",
 "via": "steamer",
-"news_date": "1866-06-27",
-"carrier": "Scotia",
-"source": "arrival lloyds:Lf69134e739fb76f7"
+"news_date": "1866-06-30",
+"carrier": "Peruvian",
+"source": "Liverpool ldp 1866-07-09 p05-c5"
 },
 {
 "date": "1866-07-12",
-"age_days": 12,
-"carrier_voyage_id": "V-the-queen-660630-2700d0",
+"age_days": 11,
+"carrier_voyage_id": null,
 "via": "steamer",
-"news_date": "1866-06-30",
-"carrier": "Queen",
-"source": "arrival herald:L499320ca3605e404"
+"news_date": "1866-07-01",
+"carrier": null,
+"source": "Liverpool ljc 1866-07-12 p03-c5"
 },
 {
 "date": "1866-07-13",
-"age_days": 13,
-"carrier_voyage_id": "V-the-queen-660630-2700d0",
+"age_days": 12,
+"carrier_voyage_id": null,
 "via": "steamer",
-"news_date": "1866-06-30",
-"carrier": "Queen",
-"source": "arrival herald:L499320ca3605e404"
+"news_date": "1866-07-01",
+"carrier": null,
+"source": "Liverpool ljc 1866-07-12 p03-c5"
 },
 {
 "date": "1866-07-14",
-"age_days": 14,
-"carrier_voyage_id": "V-the-queen-660630-2700d0",
+"age_days": 9,
+"carrier_voyage_id": "V-china-660703-f47516",
 "via": "steamer",
-"news_date": "1866-06-30",
-"carrier": "Queen",
-"source": "arrival herald:L499320ca3605e404"
+"news_date": "1866-07-05",
+"carrier": "China",
+"source": "Liverpool ldp 1866-07-14 p04-c2"
 },
 {
 "date": "1866-07-15",
-"age_days": 15,
-"carrier_voyage_id": "V-the-queen-660630-2700d0",
+"age_days": 10,
+"carrier_voyage_id": "V-china-660703-f47516",
 "via": "steamer",
-"news_date": "1866-06-30",
-"carrier": "Queen",
-"source": "arrival herald:L499320ca3605e404"
+"news_date": "1866-07-05",
+"carrier": "China",
+"source": "Liverpool ldp 1866-07-14 p04-c2"
 },
 {
 "date": "1866-07-16",
-"age_days": 13,
-"carrier_voyage_id": "V-tarifa-660703-34d6f1",
+"age_days": 11,
+"carrier_voyage_id": "V-china-660703-f47516",
 "via": "steamer",
-"news_date": "1866-07-03",
-"carrier": "Tarifa",
-"source": "arrival herald:L3b860e1d2245b93c"
+"news_date": "1866-07-05",
+"carrier": "China",
+"source": "Liverpool ldp 1866-07-14 p04-c2"
 },
 {
 "date": "1866-07-17",
-"age_days": 14,
-"carrier_voyage_id": "V-tarifa-660703-34d6f1",
+"age_days": 10,
+"carrier_voyage_id": "V-moravian-660707-09669f",
 "via": "steamer",
-"news_date": "1866-07-03",
-"carrier": "Tarifa",
-"source": "arrival herald:L3b860e1d2245b93c"
+"news_date": "1866-07-07",
+"carrier": "Moravian",
+"source": "Liverpool ldp 1866-07-17 p05-c5"
 },
 {
 "date": "1866-07-18",
-"age_days": 15,
-"carrier_voyage_id": "V-tarifa-660703-34d6f1",
+"age_days": 11,
+"carrier_voyage_id": "V-moravian-660707-09669f",
 "via": "steamer",
-"news_date": "1866-07-03",
-"carrier": "Tarifa",
-"source": "arrival herald:L3b860e1d2245b93c"
+"news_date": "1866-07-07",
+"carrier": "Moravian",
+"source": "Liverpool ldp 1866-07-17 p05-c5"
 },
 {
 "date": "1866-07-19",
 "age_days": 12,
-"carrier_voyage_id": "V-city-of-boston-660707-ffd024",
+"carrier_voyage_id": "V-moravian-660707-09669f",
 "via": "steamer",
 "news_date": "1866-07-07",
-"carrier": "City of Boston",
-"source": "arrival herald:Lccf55cea180c8660"
+"carrier": "Moravian",
+"source": "Liverpool ldp 1866-07-17 p05-c5"
 },
 {
 "date": "1866-07-20",
-"age_days": 9,
-"carrier_voyage_id": "V-java-660710-7a2f62",
+"age_days": 13,
+"carrier_voyage_id": "V-moravian-660707-09669f",
 "via": "steamer",
-"news_date": "1866-07-11",
-"carrier": "Java",
-"source": "arrival herald:L64f7f4610a7c2624"
+"news_date": "1866-07-07",
+"carrier": "Moravian",
+"source": "Liverpool ldp 1866-07-17 p05-c5"
 },
 {
 "date": "1866-07-21",
@@ -3494,7 +3494,7 @@
 "via": "steamer",
 "news_date": "1866-07-11",
 "carrier": "Java",
-"source": "arrival herald:L64f7f4610a7c2624"
+"source": "Liverpool ldp 1866-07-21 p05-c5"
 },
 {
 "date": "1866-07-22",
@@ -3503,7 +3503,7 @@
 "via": "steamer",
 "news_date": "1866-07-11",
 "carrier": "Java",
-"source": "arrival herald:L64f7f4610a7c2624"
+"source": "Liverpool ldp 1866-07-21 p05-c5"
 },
 {
 "date": "1866-07-23",
@@ -3512,7 +3512,7 @@
 "via": "steamer",
 "news_date": "1866-07-11",
 "carrier": "Java",
-"source": "arrival herald:L64f7f4610a7c2624"
+"source": "Liverpool ldp 1866-07-21 p05-c5"
 },
 {
 "date": "1866-07-24",
@@ -3521,619 +3521,632 @@
 "via": "steamer",
 "news_date": "1866-07-11",
 "carrier": "Java",
-"source": "arrival herald:L64f7f4610a7c2624"
+"source": "Liverpool ldp 1866-07-21 p05-c5"
 },
 {
 "date": "1866-07-25",
-"age_days": 14,
-"carrier_voyage_id": "V-java-660710-7a2f62",
+"age_days": 11,
+"carrier_voyage_id": "V-damascus-660714-d1aa2c",
 "via": "steamer",
-"news_date": "1866-07-11",
-"carrier": "Java",
-"source": "arrival herald:L64f7f4610a7c2624"
+"news_date": "1866-07-14",
+"carrier": "Damascus",
+"source": "Liverpool ldp 1866-07-25 p05-c5"
 },
 {
 "date": "1866-07-26",
 "age_days": 12,
-"carrier_voyage_id": "V-scotland-660726-cdf693",
+"carrier_voyage_id": "V-damascus-660714-d1aa2c",
 "via": "steamer",
 "news_date": "1866-07-14",
-"carrier": "Scotland",
-"source": "arrival herald:L0be8f0bf6552045b"
+"carrier": "Damascus",
+"source": "Liverpool ldp 1866-07-25 p05-c5"
 },
 {
 "date": "1866-07-27",
-"age_days": 13,
-"carrier_voyage_id": "V-scotland-660726-cdf693",
+"age_days": 8,
+"carrier_voyage_id": "V-cuba-660717-4991a1",
 "via": "steamer",
-"news_date": "1866-07-14",
-"carrier": "Scotland",
-"source": "arrival herald:L0be8f0bf6552045b"
+"news_date": "1866-07-19",
+"carrier": "Cuba",
+"source": "Liverpool ldp 1866-07-27 p05-c4"
 },
 {
 "date": "1866-07-28",
-"age_days": 14,
-"carrier_voyage_id": "V-scotland-660726-cdf693",
+"age_days": 9,
+"carrier_voyage_id": "V-cuba-660717-4991a1",
 "via": "steamer",
-"news_date": "1866-07-14",
-"carrier": "Scotland",
-"source": "arrival herald:L0be8f0bf6552045b"
+"news_date": "1866-07-19",
+"carrier": "Cuba",
+"source": "Liverpool ldp 1866-07-27 p05-c4"
 },
 {
 "date": "1866-07-29",
-"age_days": 15,
-"carrier_voyage_id": "V-scotland-660726-cdf693",
+"age_days": 10,
+"carrier_voyage_id": "V-cuba-660717-4991a1",
 "via": "steamer",
-"news_date": "1866-07-14",
-"carrier": "Scotland",
-"source": "arrival herald:L0be8f0bf6552045b"
+"news_date": "1866-07-19",
+"carrier": "Cuba",
+"source": "Liverpool ldp 1866-07-27 p05-c4"
 },
 {
 "date": "1866-07-30",
-"age_days": 13,
-"carrier_voyage_id": "V-aleppo-660717-c07f3f",
+"age_days": 9,
+"carrier_voyage_id": "V-edinburgh-660721-d04ec4",
 "via": "steamer",
-"news_date": "1866-07-17",
-"carrier": "Aleppo",
-"source": "arrival herald:Ld5723030a0f9909c"
+"news_date": "1866-07-21",
+"carrier": "Edinburgh",
+"source": "Liverpool ljc 1866-07-30 p03-c6"
 },
 {
 "date": "1866-07-31",
-"age_days": 14,
-"carrier_voyage_id": "V-aleppo-660717-c07f3f",
+"age_days": 10,
+"carrier_voyage_id": "V-edinburgh-660721-d04ec4",
 "via": "steamer",
-"news_date": "1866-07-17",
-"carrier": "Aleppo",
-"source": "arrival herald:Ld5723030a0f9909c"
+"news_date": "1866-07-21",
+"carrier": "Edinburgh",
+"source": "Liverpool ljc 1866-07-30 p03-c6"
 },
 {
 "date": "1866-08-01",
-"age_days": null,
+"age_days": 3,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable+steamer",
+"news_date": "1866-07-29",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-08-01 p05-c0"
 },
 {
 "date": "1866-08-02",
-"age_days": null,
+"age_days": 1,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable+steamer",
+"news_date": "1866-08-01",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-08-02 p04-c5"
 },
 {
 "date": "1866-08-03",
-"age_days": null,
+"age_days": 2,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable+steamer",
+"news_date": "1866-08-01",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-08-02 p04-c5"
 },
 {
 "date": "1866-08-04",
-"age_days": null,
+"age_days": 3,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable+steamer",
+"news_date": "1866-08-01",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-08-02 p04-c5"
 },
 {
 "date": "1866-08-05",
-"age_days": null,
+"age_days": 4,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable+steamer",
+"news_date": "1866-08-01",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-08-02 p04-c5"
 },
 {
 "date": "1866-08-06",
-"age_days": null,
+"age_days": 3,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable+steamer",
+"news_date": "1866-08-03",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-08-06 p05-c5"
 },
 {
 "date": "1866-08-07",
-"age_days": null,
+"age_days": 4,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable+steamer",
+"news_date": "1866-08-03",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-08-06 p05-c5"
 },
 {
 "date": "1866-08-08",
-"age_days": null,
+"age_days": 4,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable+steamer",
+"news_date": "1866-08-04",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-08-08 p05-c2"
 },
 {
 "date": "1866-08-09",
-"age_days": null,
+"age_days": 3,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable+steamer",
+"news_date": "1866-08-06",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-08-09 p05-c5"
 },
 {
 "date": "1866-08-10",
-"age_days": null,
+"age_days": 4,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable+steamer",
+"news_date": "1866-08-06",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-08-09 p05-c5"
 },
 {
 "date": "1866-08-11",
-"age_days": null,
+"age_days": 4,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable+steamer",
+"news_date": "1866-08-07",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-08-11 p05-c5"
 },
 {
 "date": "1866-08-12",
-"age_days": null,
+"age_days": 5,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable+steamer",
+"news_date": "1866-08-07",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-08-11 p05-c5"
 },
 {
 "date": "1866-08-13",
-"age_days": null,
+"age_days": 4,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-08-09",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-08-13 p05-c5"
 },
 {
 "date": "1866-08-14",
-"age_days": null,
+"age_days": 3,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-08-11",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-08-14 p05-c1"
 },
 {
 "date": "1866-08-15",
-"age_days": null,
+"age_days": 2,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-08-13",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-08-15 p05-c5"
 },
 {
 "date": "1866-08-16",
-"age_days": null,
+"age_days": 2,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-08-14",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-08-16 p04-c5"
 },
 {
 "date": "1866-08-17",
-"age_days": null,
+"age_days": 2,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-08-15",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-08-17 p05-c4"
 },
 {
 "date": "1866-08-18",
-"age_days": null,
+"age_days": 2,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-08-16",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-08-18 p05-c4"
 },
 {
 "date": "1866-08-19",
-"age_days": null,
+"age_days": 3,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-08-16",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-08-18 p05-c4"
 },
 {
 "date": "1866-08-20",
-"age_days": null,
+"age_days": 4,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-08-16",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-08-18 p05-c4"
 },
 {
 "date": "1866-08-21",
-"age_days": null,
+"age_days": 4,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-08-17",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-08-21 p05-c5"
 },
 {
 "date": "1866-08-22",
-"age_days": null,
+"age_days": 2,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-08-20",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-08-22 p05-c5"
 },
 {
 "date": "1866-08-23",
-"age_days": null,
+"age_days": 2,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-08-21",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-08-23 p05-c4"
 },
 {
 "date": "1866-08-24",
-"age_days": null,
+"age_days": 2,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-08-22",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-08-24 p05-c5"
 },
 {
 "date": "1866-08-25",
-"age_days": null,
+"age_days": 3,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-08-22",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-08-24 p05-c5"
 },
 {
 "date": "1866-08-26",
-"age_days": null,
+"age_days": 4,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-08-22",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-08-24 p05-c5"
 },
 {
 "date": "1866-08-27",
-"age_days": null,
+"age_days": 4,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-08-23",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-08-27 p05-c4",
+"issue_missing": true
 },
 {
 "date": "1866-08-28",
-"age_days": null,
+"age_days": 3,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-08-25",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-08-28 p05-c4"
 },
 {
 "date": "1866-08-29",
-"age_days": null,
+"age_days": 2,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-08-27",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-08-29 p05-c4"
 },
 {
 "date": "1866-08-30",
-"age_days": null,
+"age_days": 2,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-08-28",
 "carrier": null,
-"source": null
+"source": "Liverpool ljc 1866-08-30 p03-c0"
 },
 {
 "date": "1866-08-31",
-"age_days": null,
+"age_days": 2,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-08-29",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-08-31 p05-c5"
 },
 {
 "date": "1866-09-01",
-"age_days": null,
+"age_days": 2,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-08-30",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-09-01 p05-c4"
 },
 {
 "date": "1866-09-02",
-"age_days": null,
+"age_days": 3,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-08-30",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-09-01 p05-c4"
 },
 {
 "date": "1866-09-03",
-"age_days": null,
+"age_days": 3,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-08-31",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-09-03 p05-c4"
 },
 {
 "date": "1866-09-04",
-"age_days": null,
+"age_days": 3,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-09-01",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-09-04 p05-c4"
 },
 {
 "date": "1866-09-05",
-"age_days": null,
+"age_days": 2,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-09-03",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-09-05 p05-c5"
 },
 {
 "date": "1866-09-06",
-"age_days": null,
+"age_days": 2,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-09-04",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-09-06 p05-c4"
 },
 {
 "date": "1866-09-07",
-"age_days": null,
+"age_days": 2,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-09-05",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-09-07 p05-c4"
 },
 {
 "date": "1866-09-08",
-"age_days": null,
+"age_days": 3,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-09-05",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-09-07 p05-c4",
+"issue_missing": true
 },
 {
 "date": "1866-09-09",
-"age_days": null,
+"age_days": 4,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-09-05",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-09-07 p05-c4",
+"issue_missing": true
 },
 {
 "date": "1866-09-10",
-"age_days": null,
+"age_days": 3,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-09-07",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-09-10 p09-c3"
 },
 {
 "date": "1866-09-11",
-"age_days": null,
+"age_days": 3,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-09-08",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-09-11 p05-c5"
 },
 {
 "date": "1866-09-12",
-"age_days": null,
+"age_days": 2,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-09-10",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-09-12 p05-c4"
 },
 {
 "date": "1866-09-13",
-"age_days": null,
+"age_days": 2,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-09-11",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-09-13 p05-c4",
+"issue_missing": true
 },
 {
 "date": "1866-09-14",
-"age_days": null,
+"age_days": 3,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-09-11",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-09-13 p05-c4",
+"issue_missing": true
 },
 {
 "date": "1866-09-15",
-"age_days": null,
+"age_days": 4,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-09-11",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-09-13 p05-c4",
+"issue_missing": true
 },
 {
 "date": "1866-09-16",
-"age_days": null,
+"age_days": 5,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-09-11",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-09-13 p05-c4",
+"issue_missing": true
 },
 {
 "date": "1866-09-17",
-"age_days": null,
+"age_days": 3,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-09-14",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-09-17 p05-c4"
 },
 {
 "date": "1866-09-18",
-"age_days": null,
+"age_days": 3,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-09-15",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-09-18 p05-c4"
 },
 {
 "date": "1866-09-19",
-"age_days": null,
+"age_days": 2,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-09-17",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-09-19 p05-c4"
 },
 {
 "date": "1866-09-20",
-"age_days": null,
+"age_days": 3,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-09-17",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-09-19 p05-c4"
 },
 {
 "date": "1866-09-21",
-"age_days": null,
+"age_days": 4,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-09-17",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-09-19 p05-c4"
 },
 {
 "date": "1866-09-22",
-"age_days": null,
+"age_days": 4,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-09-18",
 "carrier": null,
-"source": null
+"source": "Liverpool ljc 1866-09-22 p03-c2",
+"issue_missing": true
 },
 {
 "date": "1866-09-23",
-"age_days": null,
+"age_days": 5,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-09-18",
 "carrier": null,
-"source": null
+"source": "Liverpool ljc 1866-09-22 p03-c2",
+"issue_missing": true
 },
 {
 "date": "1866-09-24",
-"age_days": null,
+"age_days": 6,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-09-18",
 "carrier": null,
-"source": null
+"source": "Liverpool ljc 1866-09-22 p03-c2",
+"issue_missing": true
 },
 {
 "date": "1866-09-25",
-"age_days": null,
+"age_days": 7,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-09-18",
 "carrier": null,
-"source": null
+"source": "Liverpool ljc 1866-09-22 p03-c2",
+"issue_missing": true
 },
 {
 "date": "1866-09-26",
-"age_days": null,
+"age_days": 8,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-09-18",
 "carrier": null,
-"source": null
+"source": "Liverpool ljc 1866-09-22 p03-c2",
+"issue_missing": true
 },
 {
 "date": "1866-09-27",
-"age_days": null,
+"age_days": 9,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-09-18",
 "carrier": null,
-"source": null
+"source": "Liverpool ljc 1866-09-22 p03-c2",
+"issue_missing": true
 },
 {
 "date": "1866-09-28",
-"age_days": null,
+"age_days": 6,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-09-22",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-09-28 p05-c1"
 },
 {
 "date": "1866-09-29",
-"age_days": null,
+"age_days": 5,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-09-24",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-09-29 p05-c4"
 },
 {
 "date": "1866-09-30",
-"age_days": null,
+"age_days": 6,
 "carrier_voyage_id": null,
-"via": null,
-"news_date": null,
+"via": "cable",
+"news_date": "1866-09-24",
 "carrier": null,
-"source": null
+"source": "Liverpool ldp 1866-09-29 p05-c4"
 }
 ],
 "meta": {
@@ -4153,13 +4166,24 @@
 "note": "London's freshest New York news in print each day."
 },
 "liverpool": {
-"data_status": "partial",
+"data_status": "complete",
 "sources": [
-"Lloyd's List home-port arrivals",
-"HMD",
-"New York Herald"
+"Liverpool Daily Post (BNA)",
+"Liverpool Journal of Commerce (BNA)"
 ],
-"note": "Steamers from New York reported arrived at Liverpool, each with news to its sailing day; 1 May - 31 July only. News telegraphed from the Irish landing ports reached Liverpool about a day before the ship, and from 1 August New York news came by cable; there is no Liverpool-dated evidence for either yet, so those days are null."
+"note": "Liverpool's freshest New York news in print each day in either paper, 1 May - 29 September, carried forward to 30 September. Six issues are not held by BNA; a day whose value was carried over a missing issue is marked issue_missing (its age may be too high: the late-September peak by about two days).",
+"missing_issues": {
+"Liverpool Daily Post": [
+"1866-09-08",
+"1866-09-15",
+"1866-09-22"
+],
+"Liverpool Journal of Commerce": [
+"1866-08-27",
+"1866-09-13",
+"1866-09-14"
+]
+}
 }
 }
 }

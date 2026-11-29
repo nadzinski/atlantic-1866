@@ -49,6 +49,13 @@
 "kind": "port"
 },
 {
+"id": "place:amherst",
+"name": "Amherst",
+"lat": 45.83,
+"lon": -64.2,
+"kind": "port"
+},
+{
 "id": "place:amsterdam",
 "name": "Amsterdam",
 "lat": 52.37,
@@ -375,6 +382,13 @@
 "name": "Calais, France",
 "lat": 50.95,
 "lon": 1.86,
+"kind": "port"
+},
+{
+"id": "place:canso",
+"name": "Canso",
+"lat": 45.33,
+"lon": -61.0,
 "kind": "port"
 },
 {
@@ -707,6 +721,13 @@
 "kind": "port"
 },
 {
+"id": "place:dungeness",
+"name": "Dungeness",
+"lat": 50.91,
+"lon": 0.98,
+"kind": "port"
+},
+{
 "id": "place:dunkirk",
 "name": "Dunkirk",
 "lat": 51.03,
@@ -886,6 +907,13 @@
 "name": "Genoa",
 "lat": 44.4,
 "lon": 8.94,
+"kind": "port"
+},
+{
+"id": "place:georgetown-dc",
+"name": "Georgetown, DC",
+"lat": 38.9,
+"lon": -77.06,
 "kind": "port"
 },
 {
@@ -1082,6 +1110,13 @@
 "name": "Havre",
 "lat": 49.49,
 "lon": 0.1,
+"kind": "port"
+},
+{
+"id": "place:havre-de-grace",
+"name": "Havre de Grace",
+"lat": 39.55,
+"lon": -76.09,
 "kind": "port"
 },
 {
@@ -1299,6 +1334,13 @@
 "name": "Limerick",
 "lat": 52.66,
 "lon": -8.62,
+"kind": "port"
+},
+{
+"id": "place:lingan",
+"name": "Lingan",
+"lat": 46.23,
+"lon": -60.06,
 "kind": "port"
 },
 {
@@ -2142,6 +2184,13 @@
 "kind": "port"
 },
 {
+"id": "place:souris",
+"name": "Souris",
+"lat": 46.35,
+"lon": -62.25,
+"kind": "port"
+},
+{
 "id": "place:south-foreland",
 "name": "South Foreland",
 "lat": 51.14,
@@ -2167,6 +2216,13 @@
 "name": "Spain",
 "lat": 40.0,
 "lon": -4.0,
+"kind": "port"
+},
+{
+"id": "place:spithead",
+"name": "Spithead",
+"lat": 50.76,
+"lon": -1.14,
 "kind": "port"
 },
 {
@@ -2230,6 +2286,13 @@
 "name": "St Petersburg",
 "lat": 59.94,
 "lon": 30.31,
+"kind": "port"
+},
+{
+"id": "place:st-pierre-miquelon",
+"name": "St Pierre, Miquelon",
+"lat": 46.78,
+"lon": -56.18,
 "kind": "port"
 },
 {
@@ -2300,6 +2363,20 @@
 "name": "Stralsund",
 "lat": 54.31,
 "lon": 13.08,
+"kind": "port"
+},
+{
+"id": "place:sullivan",
+"name": "Sullivan",
+"lat": 44.52,
+"lon": -68.2,
+"kind": "port"
+},
+{
+"id": "place:summerside",
+"name": "Summerside",
+"lat": 46.39,
+"lon": -63.79,
 "kind": "port"
 },
 {
@@ -2391,6 +2468,13 @@
 "name": "The Lizard",
 "lat": 49.96,
 "lon": -5.2,
+"kind": "port"
+},
+{
+"id": "place:the-sound",
+"name": "The Sound",
+"lat": 55.8,
+"lon": 12.75,
 "kind": "port"
 },
 {
@@ -2513,6 +2597,13 @@
 "kind": "port"
 },
 {
+"id": "place:west-point",
+"name": "West Point",
+"lat": 41.39,
+"lon": -73.96,
+"kind": "port"
+},
+{
 "id": "place:westport",
 "name": "Westport",
 "lat": 41.14,
@@ -2529,8 +2620,8 @@
 {
 "id": "place:weymouth",
 "name": "Weymouth",
-"lat": 50.61,
-"lon": -2.45,
+"lat": 42.22,
+"lon": -70.94,
 "kind": "port"
 },
 {

@@ -13,7 +13,7 @@
    "issues": 153,
    "pages": 860,
    "facts": 75201,
-   "voyages": 3875
+   "voyages": 3814
   }
  },
  {
@@ -30,7 +30,7 @@
    "issues": 129,
    "pages": 229,
    "facts": 14758,
-   "voyages": 1527
+   "voyages": 1518
   }
  },
  {
@@ -47,7 +47,7 @@
    "issues": 130,
    "pages": 246,
    "facts": 8657,
-   "voyages": 970
+   "voyages": 955
   }
  },
  {
@@ -64,7 +64,7 @@
    "issues": 130,
    "pages": 285,
    "facts": 4256,
-   "voyages": 76
+   "voyages": 73
   }
  },
  {
@@ -81,7 +81,39 @@
    "issues": 131,
    "pages": 839,
    "facts": 174286,
-   "voyages": 5481
+   "voyages": 5529
+  }
+ },
+ {
+  "title": "Liverpool Daily Post",
+  "holder": "British Newspaper Archive (original: British Library)",
+  "dates": [
+   "1866-05-01",
+   "1866-09-29"
+  ],
+  "licence": "Restricted",
+  "display": "citation only",
+  "link": "https://www.britishnewspaperarchive.co.uk/titles/liverpool-daily-post",
+  "counts": {
+   "issues": 128,
+   "pages": 458,
+   "facts": 24687
+  }
+ },
+ {
+  "title": "Liverpool Journal of Commerce",
+  "holder": "British Newspaper Archive (original: British Library)",
+  "dates": [
+   "1866-05-01",
+   "1866-09-29"
+  ],
+  "licence": "Restricted",
+  "display": "citation only",
+  "link": "https://www.britishnewspaperarchive.co.uk/titles/liverpool-journal-of-commerce",
+  "counts": {
+   "issues": 128,
+   "pages": 359,
+   "facts": 64429
   }
  },
  {
@@ -276,7 +308,7 @@
   "link": "https://archive.org/details/HECROS1866",
   "counts": {
    "entries": 26166,
-   "matches": 617
+   "matches": 637
   }
  },
  {
@@ -291,7 +323,7 @@
   "link": "https://research.mysticseaport.org/item/l0237571866/",
   "counts": {
    "entries": 16956,
-   "matches": 1056
+   "matches": 1025
   }
  },
  {
@@ -306,7 +338,7 @@
   "link": "https://archive.org/details/mercantilenavylist1866",
   "counts": {
    "entries": 36758,
-   "matches": 40
+   "matches": 54
   }
  },
  {
@@ -331,7 +363,7 @@
   "display": "image, credited",
   "link": "https://commons.wikimedia.org/",
   "counts": {
-   "images": 30
+   "images": 31
   }
  }
 ]
