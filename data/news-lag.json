@@ -1376,6 +1376,555 @@
 "news_date": "1866-09-28",
 "carrier": null,
 "source": "dateline herald:L113944bf09e22389"
+},
+{
+"date": "1866-10-01",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-09-30",
+"carrier": null,
+"source": "carried_news herald:L3daab7213fb4e28c"
+},
+{
+"date": "1866-10-02",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-01",
+"carrier": null,
+"source": "carried_news herald:Lfe50e4eecd25ca06"
+},
+{
+"date": "1866-10-03",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-02",
+"carrier": null,
+"source": "carried_news herald:Lf072830e19041fb3"
+},
+{
+"date": "1866-10-04",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-03",
+"carrier": null,
+"source": "carried_news herald:Lb8eecc77d43dba93"
+},
+{
+"date": "1866-10-05",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-04",
+"carrier": null,
+"source": "dateline herald:L054ffb43ea10e9b2"
+},
+{
+"date": "1866-10-06",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-05",
+"carrier": null,
+"source": "carried_news herald:L9ee09f7ce96ab521"
+},
+{
+"date": "1866-10-07",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-06",
+"carrier": null,
+"source": "dateline herald:L2feb9f462282a543"
+},
+{
+"date": "1866-10-08",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-07",
+"carrier": null,
+"source": "carried_news herald:L3bf29b365bd2d8ac"
+},
+{
+"date": "1866-10-09",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-07",
+"carrier": null,
+"source": "carried_news herald:L3bf29b365bd2d8ac"
+},
+{
+"date": "1866-10-10",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-07",
+"carrier": null,
+"source": "carried_news herald:L3bf29b365bd2d8ac"
+},
+{
+"date": "1866-10-11",
+"age_days": 4,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-07",
+"carrier": null,
+"source": "carried_news herald:L3bf29b365bd2d8ac"
+},
+{
+"date": "1866-10-12",
+"age_days": 5,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-07",
+"carrier": null,
+"source": "carried_news herald:L3bf29b365bd2d8ac"
+},
+{
+"date": "1866-10-13",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-12",
+"carrier": null,
+"source": "carried_news herald:Lc3b438850678030e"
+},
+{
+"date": "1866-10-14",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-13",
+"carrier": null,
+"source": "dateline herald:L973422febd89f113"
+},
+{
+"date": "1866-10-15",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-13",
+"carrier": null,
+"source": "dateline herald:L973422febd89f113"
+},
+{
+"date": "1866-10-16",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-15",
+"carrier": null,
+"source": "carried_news herald:L80809ab80ae6621e"
+},
+{
+"date": "1866-10-17",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-16",
+"carrier": null,
+"source": "carried_news herald:Lfd1dc2a19c1fb6b5"
+},
+{
+"date": "1866-10-18",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-17",
+"carrier": null,
+"source": "carried_news herald:L8688043b2d7d7955"
+},
+{
+"date": "1866-10-19",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-17",
+"carrier": null,
+"source": "carried_news herald:L8688043b2d7d7955"
+},
+{
+"date": "1866-10-20",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-19",
+"carrier": null,
+"source": "carried_news herald:Le02ed729433b4337"
+},
+{
+"date": "1866-10-21",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-20",
+"carrier": null,
+"source": "carried_news herald:L6f48f73ff72412ea"
+},
+{
+"date": "1866-10-22",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-20",
+"carrier": null,
+"source": "carried_news herald:L6f48f73ff72412ea"
+},
+{
+"date": "1866-10-23",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-22",
+"carrier": null,
+"source": "dateline herald:L5b9099d1379e8586"
+},
+{
+"date": "1866-10-24",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-23",
+"carrier": null,
+"source": "carried_news herald:L1355d2c7d73fd42e"
+},
+{
+"date": "1866-10-25",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-24",
+"carrier": null,
+"source": "carried_news herald:L972449503e97aba2"
+},
+{
+"date": "1866-10-26",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-25",
+"carrier": null,
+"source": "carried_news herald:L29817d0a6e564ae9"
+},
+{
+"date": "1866-10-27",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-26",
+"carrier": null,
+"source": "carried_news herald:L1ea85132f2d52ca9"
+},
+{
+"date": "1866-10-28",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-26",
+"carrier": null,
+"source": "carried_news herald:L1ea85132f2d52ca9"
+},
+{
+"date": "1866-10-29",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-26",
+"carrier": null,
+"source": "carried_news herald:L1ea85132f2d52ca9"
+},
+{
+"date": "1866-10-30",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-28",
+"carrier": null,
+"source": "dateline herald:L693a5ed87584762b"
+},
+{
+"date": "1866-10-31",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-28",
+"carrier": null,
+"source": "dateline herald:L693a5ed87584762b"
+},
+{
+"date": "1866-11-01",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-30",
+"carrier": null,
+"source": "carried_news herald:L2af51f6cf4db91fb"
+},
+{
+"date": "1866-11-02",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-30",
+"carrier": null,
+"source": "carried_news herald:L2af51f6cf4db91fb"
+},
+{
+"date": "1866-11-03",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-01",
+"carrier": null,
+"source": "dateline herald:Lcdc4ac4c527aef22"
+},
+{
+"date": "1866-11-04",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-03",
+"carrier": null,
+"source": "carried_news herald:L8bfbd10888b62372"
+},
+{
+"date": "1866-11-05",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-04",
+"carrier": null,
+"source": "dateline herald:Ld04707ba8e28c1e6"
+},
+{
+"date": "1866-11-06",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-05",
+"carrier": null,
+"source": "dateline herald:L64fb919911713ce0"
+},
+{
+"date": "1866-11-07",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-06",
+"carrier": null,
+"source": "carried_news herald:L91d056e383a905ba"
+},
+{
+"date": "1866-11-08",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-07",
+"carrier": null,
+"source": "dateline herald:L4092a137887b8ab3"
+},
+{
+"date": "1866-11-09",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-08",
+"carrier": null,
+"source": "carried_news herald:L172435b2d0d4af6f"
+},
+{
+"date": "1866-11-10",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-09",
+"carrier": null,
+"source": "dateline herald:L7101c0524ed75666"
+},
+{
+"date": "1866-11-11",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-10",
+"carrier": null,
+"source": "carried_news herald:L412a6dc26122263b"
+},
+{
+"date": "1866-11-12",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-11",
+"carrier": null,
+"source": "dateline herald:Le85e7a8ee296e8fd"
+},
+{
+"date": "1866-11-13",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-12",
+"carrier": null,
+"source": "dateline herald:L8b905335d389ed9f"
+},
+{
+"date": "1866-11-14",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-13",
+"carrier": null,
+"source": "dateline herald:L98d5223c4634843a"
+},
+{
+"date": "1866-11-15",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-14",
+"carrier": null,
+"source": "dateline herald:L0951134fd99a8bc2"
+},
+{
+"date": "1866-11-16",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-15",
+"carrier": null,
+"source": "dateline herald:Ld6693ff02c626029"
+},
+{
+"date": "1866-11-17",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-16",
+"carrier": null,
+"source": "carried_news herald:L75fd37731cb48219"
+},
+{
+"date": "1866-11-18",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-17",
+"carrier": null,
+"source": "carried_news herald:Lff02f39878aee496"
+},
+{
+"date": "1866-11-19",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-18",
+"carrier": null,
+"source": "dateline herald:L0c6e976e63e253d4"
+},
+{
+"date": "1866-11-20",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-19",
+"carrier": null,
+"source": "carried_news herald:L503e676ef7a8151e"
+},
+{
+"date": "1866-11-21",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-20",
+"carrier": null,
+"source": "carried_news herald:L418abb2d3fe6d30b"
+},
+{
+"date": "1866-11-22",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-20",
+"carrier": null,
+"source": "carried_news herald:L418abb2d3fe6d30b"
+},
+{
+"date": "1866-11-23",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-21",
+"carrier": null,
+"source": "dateline herald:L0a215e19d668a85e"
+},
+{
+"date": "1866-11-24",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-23",
+"carrier": null,
+"source": "carried_news herald:L3fba93dd81f29ccb"
+},
+{
+"date": "1866-11-25",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-24",
+"carrier": null,
+"source": "dateline herald:L86f82f7bebc6a0fd"
+},
+{
+"date": "1866-11-26",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-25",
+"carrier": null,
+"source": "carried_news herald:L549390cdb76a21a4"
+},
+{
+"date": "1866-11-27",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-26",
+"carrier": null,
+"source": "dateline herald:Le6c714b9a4522350"
+},
+{
+"date": "1866-11-28",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-27",
+"carrier": null,
+"source": "carried_news herald:Lb0cae7fd908d1fea"
+},
+{
+"date": "1866-11-29",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-28",
+"carrier": null,
+"source": "carried_news herald:L3bc10c82530ecc75"
+},
+{
+"date": "1866-11-30",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-29",
+"carrier": null,
+"source": "carried_news herald:L66e55c1057452e07"
 }
 ],
 "london": [
@@ -1634,7 +2183,7 @@
 {
 "date": "1866-05-29",
 "age_days": 10,
-"carrier_voyage_id": "V-city-of-paris-660529-7ddfcd",
+"carrier_voyage_id": "V-city-of-paris-660529-7ddfcdx",
 "via": "steamer",
 "news_date": "1866-05-19",
 "carrier": "City of Paris",
@@ -1643,7 +2192,7 @@
 {
 "date": "1866-05-30",
 "age_days": 11,
-"carrier_voyage_id": "V-city-of-paris-660529-7ddfcd",
+"carrier_voyage_id": "V-city-of-paris-660529-7ddfcdx",
 "via": "steamer",
 "news_date": "1866-05-19",
 "carrier": "City of Paris",
@@ -1652,7 +2201,7 @@
 {
 "date": "1866-05-31",
 "age_days": 12,
-"carrier_voyage_id": "V-city-of-paris-660529-7ddfcd",
+"carrier_voyage_id": "V-city-of-paris-660529-7ddfcdx",
 "via": "steamer",
 "news_date": "1866-05-19",
 "carrier": "City of Paris",
@@ -2755,6 +3304,555 @@
 "news_date": "1866-09-27",
 "carrier": null,
 "source": "HMD sun 1866-09-29 0002194_18660929_art0058"
+},
+{
+"date": "1866-10-01",
+"age_days": 4,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-09-27",
+"carrier": null,
+"source": "HMD sun 1866-09-29 0002194_18660929_art0058"
+},
+{
+"date": "1866-10-02",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-09-29",
+"carrier": null,
+"source": "HMD express 1866-10-02 0002642_18661002_art0008"
+},
+{
+"date": "1866-10-03",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-01",
+"carrier": null,
+"source": "HMD express 1866-10-03 0002642_18661003_art0007"
+},
+{
+"date": "1866-10-04",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-02",
+"carrier": null,
+"source": "HMD sun 1866-10-04 0002194_18661004_art0038"
+},
+{
+"date": "1866-10-05",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-03",
+"carrier": null,
+"source": "HMD express 1866-10-05 0002642_18661005_art0002"
+},
+{
+"date": "1866-10-06",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-04",
+"carrier": null,
+"source": "HMD sun 1866-10-06 0002194_18661006_art0107"
+},
+{
+"date": "1866-10-07",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-04",
+"carrier": null,
+"source": "HMD sun 1866-10-06 0002194_18661006_art0107"
+},
+{
+"date": "1866-10-08",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-05",
+"carrier": null,
+"source": "HMD express 1866-10-08 0002642_18661008_art0005"
+},
+{
+"date": "1866-10-09",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-06",
+"carrier": null,
+"source": "HMD express 1866-10-09 0002642_18661009_art0005"
+},
+{
+"date": "1866-10-10",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-08",
+"carrier": null,
+"source": "HMD express 1866-10-10 0002642_18661010_art0005"
+},
+{
+"date": "1866-10-11",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-09",
+"carrier": null,
+"source": "HMD sun 1866-10-11 0002194_18661011_art0017"
+},
+{
+"date": "1866-10-12",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-09",
+"carrier": null,
+"source": "HMD sun 1866-10-11 0002194_18661011_art0017"
+},
+{
+"date": "1866-10-13",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-10",
+"carrier": null,
+"source": "HMD sun 1866-10-13 0002194_18661013_art0073"
+},
+{
+"date": "1866-10-14",
+"age_days": 4,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-10",
+"carrier": null,
+"source": "HMD sun 1866-10-13 0002194_18661013_art0073"
+},
+{
+"date": "1866-10-15",
+"age_days": 5,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-10",
+"carrier": null,
+"source": "HMD sun 1866-10-13 0002194_18661013_art0073"
+},
+{
+"date": "1866-10-16",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-15",
+"carrier": null,
+"source": "HMD sun 1866-10-16 0002194_18661016_art0010"
+},
+{
+"date": "1866-10-17",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-15",
+"carrier": null,
+"source": "HMD sun 1866-10-16 0002194_18661016_art0010"
+},
+{
+"date": "1866-10-18",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-16",
+"carrier": null,
+"source": "HMD express 1866-10-18 0002642_18661018_art0007"
+},
+{
+"date": "1866-10-19",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-17",
+"carrier": null,
+"source": "HMD express 1866-10-19 0002642_18661019_art0011"
+},
+{
+"date": "1866-10-20",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-18",
+"carrier": null,
+"source": "HMD sun 1866-10-20 0002194_18661020_art0080"
+},
+{
+"date": "1866-10-21",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-18",
+"carrier": null,
+"source": "HMD sun 1866-10-20 0002194_18661020_art0080"
+},
+{
+"date": "1866-10-22",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-19",
+"carrier": null,
+"source": "HMD express 1866-10-22 0002642_18661022_art0004"
+},
+{
+"date": "1866-10-23",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-20",
+"carrier": null,
+"source": "HMD express 1866-10-23 0002642_18661023_art0004"
+},
+{
+"date": "1866-10-24",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-22",
+"carrier": null,
+"source": "HMD express 1866-10-24 0002642_18661024_art0003"
+},
+{
+"date": "1866-10-25",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-23",
+"carrier": null,
+"source": "HMD express 1866-10-25 0002642_18661025_art0009"
+},
+{
+"date": "1866-10-26",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-24",
+"carrier": null,
+"source": "HMD express 1866-10-26 0002642_18661026_art0010"
+},
+{
+"date": "1866-10-27",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-25",
+"carrier": null,
+"source": "HMD express 1866-10-27 0002642_18661027_art0004"
+},
+{
+"date": "1866-10-28",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-25",
+"carrier": null,
+"source": "HMD express 1866-10-27 0002642_18661027_art0004"
+},
+{
+"date": "1866-10-29",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-26",
+"carrier": null,
+"source": "HMD express 1866-10-29 0002642_18661029_art0006"
+},
+{
+"date": "1866-10-30",
+"age_days": 4,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-26",
+"carrier": null,
+"source": "HMD express 1866-10-29 0002642_18661029_art0006"
+},
+{
+"date": "1866-10-31",
+"age_days": 4,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-27",
+"carrier": null,
+"source": "HMD sun 1866-10-31 0002194_18661031_art0033"
+},
+{
+"date": "1866-11-01",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-29",
+"carrier": null,
+"source": "HMD express 1866-11-01 0002642_18661101_art0007"
+},
+{
+"date": "1866-11-02",
+"age_days": 4,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-29",
+"carrier": null,
+"source": "HMD express 1866-11-01 0002642_18661101_art0007"
+},
+{
+"date": "1866-11-03",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-01",
+"carrier": null,
+"source": "HMD sun 1866-11-03 0002194_18661103_art0055"
+},
+{
+"date": "1866-11-04",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-01",
+"carrier": null,
+"source": "HMD sun 1866-11-03 0002194_18661103_art0055"
+},
+{
+"date": "1866-11-05",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-02",
+"carrier": null,
+"source": "HMD express 1866-11-05 0002642_18661105_art0008"
+},
+{
+"date": "1866-11-06",
+"age_days": 0,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-06",
+"carrier": null,
+"source": "HMD express 1866-11-06 0002642_18661106_art0012"
+},
+{
+"date": "1866-11-07",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-06",
+"carrier": null,
+"source": "HMD express 1866-11-06 0002642_18661106_art0012"
+},
+{
+"date": "1866-11-08",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-07",
+"carrier": null,
+"source": "HMD sun 1866-11-08 0002194_18661108_art0011"
+},
+{
+"date": "1866-11-09",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-08",
+"carrier": null,
+"source": "HMD sun 1866-11-09 0002194_18661109_art0035"
+},
+{
+"date": "1866-11-10",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-09",
+"carrier": null,
+"source": "HMD sun 1866-11-10 0002194_18661110_art0052"
+},
+{
+"date": "1866-11-11",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-09",
+"carrier": null,
+"source": "HMD sun 1866-11-10 0002194_18661110_art0052"
+},
+{
+"date": "1866-11-12",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-10",
+"carrier": null,
+"source": "HMD express 1866-11-12 0002642_18661112_art0011"
+},
+{
+"date": "1866-11-13",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-10",
+"carrier": null,
+"source": "HMD express 1866-11-12 0002642_18661112_art0011"
+},
+{
+"date": "1866-11-14",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-12",
+"carrier": null,
+"source": "HMD express 1866-11-14 0002642_18661114_art0016"
+},
+{
+"date": "1866-11-15",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-14",
+"carrier": null,
+"source": "HMD sun 1866-11-15 0002194_18661115_art0020"
+},
+{
+"date": "1866-11-16",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-14",
+"carrier": null,
+"source": "HMD sun 1866-11-15 0002194_18661115_art0020"
+},
+{
+"date": "1866-11-17",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-15",
+"carrier": null,
+"source": "HMD express 1866-11-17 0002642_18661117_art0013"
+},
+{
+"date": "1866-11-18",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-15",
+"carrier": null,
+"source": "HMD express 1866-11-17 0002642_18661117_art0013"
+},
+{
+"date": "1866-11-19",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-18",
+"carrier": null,
+"source": "HMD express 1866-11-19 0002642_18661119_art0004"
+},
+{
+"date": "1866-11-20",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-19",
+"carrier": null,
+"source": "HMD sun 1866-11-20 0002194_18661120_art0054"
+},
+{
+"date": "1866-11-21",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-20",
+"carrier": null,
+"source": "HMD sun 1866-11-21 0002194_18661121_art0026"
+},
+{
+"date": "1866-11-22",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-20",
+"carrier": null,
+"source": "HMD sun 1866-11-21 0002194_18661121_art0026"
+},
+{
+"date": "1866-11-23",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-20",
+"carrier": null,
+"source": "HMD sun 1866-11-21 0002194_18661121_art0026"
+},
+{
+"date": "1866-11-24",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-21",
+"carrier": null,
+"source": "HMD express 1866-11-24 0002642_18661124_art0006"
+},
+{
+"date": "1866-11-25",
+"age_days": 4,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-21",
+"carrier": null,
+"source": "HMD express 1866-11-24 0002642_18661124_art0006"
+},
+{
+"date": "1866-11-26",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-23",
+"carrier": null,
+"source": "HMD sun 1866-11-26 0002194_18661126_art0188"
+},
+{
+"date": "1866-11-27",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-26",
+"carrier": null,
+"source": "HMD sun 1866-11-27 0002194_18661127_art0016"
+},
+{
+"date": "1866-11-28",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-27",
+"carrier": null,
+"source": "HMD sun 1866-11-28 0002194_18661128_art0028"
+},
+{
+"date": "1866-11-29",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-28",
+"carrier": null,
+"source": "HMD sun 1866-11-29 0002194_18661129_art0028"
+},
+{
+"date": "1866-11-30",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-28",
+"carrier": null,
+"source": "HMD sun 1866-11-29 0002194_18661129_art0028"
 }
 ],
 "liverpool": [
@@ -3022,7 +4120,7 @@
 {
 "date": "1866-05-30",
 "age_days": 11,
-"carrier_voyage_id": "V-city-of-paris-660529-7ddfcd",
+"carrier_voyage_id": "V-city-of-paris-660529-7ddfcdx",
 "via": "steamer",
 "news_date": "1866-05-19",
 "carrier": "City of Paris",
@@ -3031,7 +4129,7 @@
 {
 "date": "1866-05-31",
 "age_days": 12,
-"carrier_voyage_id": "V-city-of-paris-660529-7ddfcd",
+"carrier_voyage_id": "V-city-of-paris-660529-7ddfcdx",
 "via": "steamer",
 "news_date": "1866-05-19",
 "carrier": "City of Paris",
@@ -3040,7 +4138,7 @@
 {
 "date": "1866-06-01",
 "age_days": 13,
-"carrier_voyage_id": "V-city-of-paris-660529-7ddfcd",
+"carrier_voyage_id": "V-city-of-paris-660529-7ddfcdx",
 "via": "steamer",
 "news_date": "1866-05-19",
 "carrier": "City of Paris",
@@ -4147,6 +5245,558 @@
 "news_date": "1866-09-24",
 "carrier": null,
 "source": "Liverpool ldp 1866-09-29 p05-c4"
+},
+{
+"date": "1866-10-01",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-09-28",
+"carrier": null,
+"source": "Liverpool ldp 1866-10-01 p05-c4"
+},
+{
+"date": "1866-10-02",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-09-29",
+"carrier": null,
+"source": "Liverpool ldp 1866-10-02 p05-c4"
+},
+{
+"date": "1866-10-03",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-01",
+"carrier": null,
+"source": "Liverpool ldp 1866-10-03 p05-c4"
+},
+{
+"date": "1866-10-04",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-02",
+"carrier": null,
+"source": "Liverpool ldp 1866-10-04 p05-c5"
+},
+{
+"date": "1866-10-05",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-03",
+"carrier": null,
+"source": "Liverpool ldp 1866-10-05 p05-c4"
+},
+{
+"date": "1866-10-06",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-03",
+"carrier": null,
+"source": "Liverpool ldp 1866-10-05 p05-c4",
+"issue_missing": true
+},
+{
+"date": "1866-10-07",
+"age_days": 4,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-03",
+"carrier": null,
+"source": "Liverpool ldp 1866-10-05 p05-c4",
+"issue_missing": true
+},
+{
+"date": "1866-10-08",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-05",
+"carrier": null,
+"source": "Liverpool ldp 1866-10-08 p05-c4"
+},
+{
+"date": "1866-10-09",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-06",
+"carrier": null,
+"source": "Liverpool ldp 1866-10-09 p05-c4"
+},
+{
+"date": "1866-10-10",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-08",
+"carrier": null,
+"source": "Liverpool ldp 1866-10-10 p05-c5"
+},
+{
+"date": "1866-10-11",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-08",
+"carrier": null,
+"source": "Liverpool ldp 1866-10-10 p05-c5"
+},
+{
+"date": "1866-10-12",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-10",
+"carrier": null,
+"source": "Liverpool ldp 1866-10-12 p08-c5"
+},
+{
+"date": "1866-10-13",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-10",
+"carrier": null,
+"source": "Liverpool ldp 1866-10-12 p08-c5"
+},
+{
+"date": "1866-10-14",
+"age_days": 4,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-10",
+"carrier": null,
+"source": "Liverpool ldp 1866-10-12 p08-c5"
+},
+{
+"date": "1866-10-15",
+"age_days": 5,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-10",
+"carrier": null,
+"source": "Liverpool ldp 1866-10-12 p08-c5"
+},
+{
+"date": "1866-10-16",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-15",
+"carrier": null,
+"source": "Liverpool ldp 1866-10-16 p09-c0"
+},
+{
+"date": "1866-10-17",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-15",
+"carrier": null,
+"source": "Liverpool ldp 1866-10-16 p09-c0"
+},
+{
+"date": "1866-10-18",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-16",
+"carrier": null,
+"source": "Liverpool ldp 1866-10-18 p05-c5"
+},
+{
+"date": "1866-10-19",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-17",
+"carrier": null,
+"source": "Liverpool ldp 1866-10-19 p05-c5"
+},
+{
+"date": "1866-10-20",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-17",
+"carrier": null,
+"source": "Liverpool ldp 1866-10-19 p05-c5"
+},
+{
+"date": "1866-10-21",
+"age_days": 4,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-17",
+"carrier": null,
+"source": "Liverpool ldp 1866-10-19 p05-c5"
+},
+{
+"date": "1866-10-22",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-19",
+"carrier": null,
+"source": "Liverpool ljc 1866-10-22 p03-c3"
+},
+{
+"date": "1866-10-23",
+"age_days": 4,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-19",
+"carrier": null,
+"source": "Liverpool ljc 1866-10-22 p03-c3"
+},
+{
+"date": "1866-10-24",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-22",
+"carrier": null,
+"source": "Liverpool ljc 1866-10-24 p03-c1"
+},
+{
+"date": "1866-10-25",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-23",
+"carrier": null,
+"source": "Liverpool ljc 1866-10-25 p03-c2"
+},
+{
+"date": "1866-10-26",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-23",
+"carrier": null,
+"source": "Liverpool ljc 1866-10-25 p03-c2"
+},
+{
+"date": "1866-10-27",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-25",
+"carrier": null,
+"source": "Liverpool ljc 1866-10-27 p03-c2"
+},
+{
+"date": "1866-10-28",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-25",
+"carrier": null,
+"source": "Liverpool ljc 1866-10-27 p03-c2"
+},
+{
+"date": "1866-10-29",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-26",
+"carrier": null,
+"source": "Liverpool ljc 1866-10-29 p03-c0"
+},
+{
+"date": "1866-10-30",
+"age_days": 4,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-26",
+"carrier": null,
+"source": "Liverpool ljc 1866-10-29 p03-c0"
+},
+{
+"date": "1866-10-31",
+"age_days": 5,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-26",
+"carrier": null,
+"source": "Liverpool ljc 1866-10-29 p03-c0"
+},
+{
+"date": "1866-11-01",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-29",
+"carrier": null,
+"source": "Liverpool ljc 1866-11-01 p03-c3"
+},
+{
+"date": "1866-11-02",
+"age_days": 4,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-29",
+"carrier": null,
+"source": "Liverpool ljc 1866-11-01 p03-c3"
+},
+{
+"date": "1866-11-03",
+"age_days": 4,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-30",
+"carrier": null,
+"source": "Liverpool ljc 1866-11-03 p03-c3"
+},
+{
+"date": "1866-11-04",
+"age_days": 5,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-10-30",
+"carrier": null,
+"source": "Liverpool ljc 1866-11-03 p03-c3"
+},
+{
+"date": "1866-11-05",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-02",
+"carrier": null,
+"source": "Liverpool ljc 1866-11-05 p03-c1"
+},
+{
+"date": "1866-11-06",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-03",
+"carrier": null,
+"source": "Liverpool ljc 1866-11-06 p03-c3"
+},
+{
+"date": "1866-11-07",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-05",
+"carrier": null,
+"source": "Liverpool ljc 1866-11-07 p03-c1"
+},
+{
+"date": "1866-11-08",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-06",
+"carrier": null,
+"source": "Liverpool ljc 1866-11-08 p02-c4"
+},
+{
+"date": "1866-11-09",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-07",
+"carrier": null,
+"source": "Liverpool ljc 1866-11-09 p03-c3"
+},
+{
+"date": "1866-11-10",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-08",
+"carrier": null,
+"source": "Liverpool ljc 1866-11-10 p03-c3"
+},
+{
+"date": "1866-11-11",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-08",
+"carrier": null,
+"source": "Liverpool ljc 1866-11-10 p03-c3"
+},
+{
+"date": "1866-11-12",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-09",
+"carrier": null,
+"source": "Liverpool ljc 1866-11-12 p03-c0"
+},
+{
+"date": "1866-11-13",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-10",
+"carrier": null,
+"source": "Liverpool ljc 1866-11-13 p03-c3"
+},
+{
+"date": "1866-11-14",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-12",
+"carrier": null,
+"source": "Liverpool ljc 1866-11-14 p03-c1"
+},
+{
+"date": "1866-11-15",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-12",
+"carrier": null,
+"source": "Liverpool ljc 1866-11-14 p03-c1"
+},
+{
+"date": "1866-11-16",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-14",
+"carrier": null,
+"source": "Liverpool ljc 1866-11-16 p03-c3"
+},
+{
+"date": "1866-11-17",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-15",
+"carrier": null,
+"source": "Liverpool ljc 1866-11-17 p03-c3"
+},
+{
+"date": "1866-11-18",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-15",
+"carrier": null,
+"source": "Liverpool ljc 1866-11-17 p03-c3"
+},
+{
+"date": "1866-11-19",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-16",
+"carrier": null,
+"source": "Liverpool ljc 1866-11-19 p03-c2"
+},
+{
+"date": "1866-11-20",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-17",
+"carrier": null,
+"source": "Liverpool ljc 1866-11-20 p03-c2"
+},
+{
+"date": "1866-11-21",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-19",
+"carrier": null,
+"source": "Liverpool ljc 1866-11-21 p03-c3"
+},
+{
+"date": "1866-11-22",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-20",
+"carrier": null,
+"source": "Liverpool ljc 1866-11-22 p03-c3"
+},
+{
+"date": "1866-11-23",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-20",
+"carrier": null,
+"source": "Liverpool ljc 1866-11-22 p03-c3"
+},
+{
+"date": "1866-11-24",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-21",
+"carrier": null,
+"source": "Liverpool ljc 1866-11-24 p03-c2"
+},
+{
+"date": "1866-11-25",
+"age_days": 4,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-21",
+"carrier": null,
+"source": "Liverpool ljc 1866-11-24 p03-c2"
+},
+{
+"date": "1866-11-26",
+"age_days": 4,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-22",
+"carrier": null,
+"source": "Liverpool ljc 1866-11-26 p03-c1"
+},
+{
+"date": "1866-11-27",
+"age_days": 3,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-24",
+"carrier": null,
+"source": "Liverpool ljc 1866-11-27 p03-c4"
+},
+{
+"date": "1866-11-28",
+"age_days": 1,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-27",
+"carrier": null,
+"source": "Liverpool ljc 1866-11-28 p03-c5"
+},
+{
+"date": "1866-11-29",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-27",
+"carrier": null,
+"source": "Liverpool ljc 1866-11-28 p03-c5",
+"issue_missing": true
+},
+{
+"date": "1866-11-30",
+"age_days": 2,
+"carrier_voyage_id": null,
+"via": "cable",
+"news_date": "1866-11-28",
+"carrier": null,
+"source": "Liverpool ljc 1866-11-30 p03-c2"
 }
 ],
 "meta": {
@@ -4167,21 +5817,25 @@
 },
 "liverpool": {
 "data_status": "complete",
+"complete_to": "1866-10-20",
 "sources": [
 "Liverpool Daily Post (BNA)",
 "Liverpool Journal of Commerce (BNA)"
 ],
-"note": "Liverpool's freshest New York news in print each day in either paper, 1 May - 29 September, carried forward to 30 September. Six issues are not held by BNA; a day whose value was carried over a missing issue is marked issue_missing (its age may be too high: the late-September peak by about two days).",
+"note": "Liverpool's freshest New York news in print each day in either paper. Both papers are read 1 May - 20 October; from 21 October to 30 November the Journal of Commerce alone (about one cable item an issue, so a one-day gap may be the reading, not the cable). 8 issues are not held by BNA; a day whose value was carried over a missing issue is marked issue_missing (its age may be too high: the late-September peak by about two days).",
+"daily_post_read_to": "1866-10-20",
 "missing_issues": {
 "Liverpool Daily Post": [
 "1866-09-08",
 "1866-09-15",
-"1866-09-22"
+"1866-09-22",
+"1866-10-06"
 ],
 "Liverpool Journal of Commerce": [
 "1866-08-27",
 "1866-09-13",
-"1866-09-14"
+"1866-09-14",
+"1866-11-29"
 ]
 }
 }

@@ -4,16 +4,16 @@
   "holder": "Library of Congress, Chronicling America",
   "dates": [
    "1866-05-01",
-   "1866-09-30"
+   "1866-11-30"
   ],
   "licence": "No known restrictions",
   "display": "crops (IIIF)",
   "link": "https://chroniclingamerica.loc.gov/lccn/sn83030313/",
   "counts": {
-   "issues": 153,
-   "pages": 860,
-   "facts": 75201,
-   "voyages": 3814
+   "issues": 214,
+   "pages": 1195,
+   "facts": 109876,
+   "voyages": 5325
   }
  },
  {
@@ -21,16 +21,16 @@
   "holder": "Library of Congress, Chronicling America",
   "dates": [
    "1866-05-01",
-   "1866-09-29"
+   "1866-11-30"
   ],
   "licence": "No known restrictions",
   "display": "crops (IIIF)",
   "link": "https://chroniclingamerica.loc.gov/lccn/sn83030214/",
   "counts": {
-   "issues": 129,
-   "pages": 229,
-   "facts": 14758,
-   "voyages": 1518
+   "issues": 182,
+   "pages": 325,
+   "facts": 19991,
+   "voyages": 2016
   }
  },
  {
@@ -38,16 +38,16 @@
   "holder": "Library of Congress, Chronicling America",
   "dates": [
    "1866-05-01",
-   "1866-09-29"
+   "1866-11-30"
   ],
   "licence": "No known restrictions",
   "display": "crops (IIIF)",
   "link": "https://chroniclingamerica.loc.gov/lccn/sn83030272/",
   "counts": {
-   "issues": 130,
-   "pages": 246,
-   "facts": 8657,
-   "voyages": 955
+   "issues": 183,
+   "pages": 368,
+   "facts": 12477,
+   "voyages": 1308
   }
  },
  {
@@ -55,16 +55,16 @@
   "holder": "Library of Congress, Chronicling America",
   "dates": [
    "1866-05-01",
-   "1866-09-29"
+   "1866-11-30"
   ],
   "licence": "No known restrictions",
   "display": "crops (IIIF)",
   "link": "https://chroniclingamerica.loc.gov/lccn/sn83045462/",
   "counts": {
-   "issues": 130,
-   "pages": 285,
-   "facts": 4256,
-   "voyages": 73
+   "issues": 182,
+   "pages": 398,
+   "facts": 6449,
+   "voyages": 109
   }
  },
  {
@@ -72,16 +72,16 @@
   "holder": "British Newspaper Archive (original: British Library)",
   "dates": [
    "1866-05-01",
-   "1866-09-29"
+   "1866-11-30"
   ],
   "licence": "Restricted",
   "display": "citation only",
   "link": "https://www.britishnewspaperarchive.co.uk/titles/lloyds-list",
   "counts": {
-   "issues": 131,
-   "pages": 839,
-   "facts": 174286,
-   "voyages": 5529
+   "issues": 184,
+   "pages": 1194,
+   "facts": 243110,
+   "voyages": 7183
   }
  },
  {
@@ -89,15 +89,15 @@
   "holder": "British Newspaper Archive (original: British Library)",
   "dates": [
    "1866-05-01",
-   "1866-09-29"
+   "1866-10-20"
   ],
   "licence": "Restricted",
   "display": "citation only",
   "link": "https://www.britishnewspaperarchive.co.uk/titles/liverpool-daily-post",
   "counts": {
-   "issues": 128,
-   "pages": 458,
-   "facts": 24687
+   "issues": 145,
+   "pages": 521,
+   "facts": 27885
   }
  },
  {
@@ -105,15 +105,15 @@
   "holder": "British Newspaper Archive (original: British Library)",
   "dates": [
    "1866-05-01",
-   "1866-09-29"
+   "1866-11-30"
   ],
   "licence": "Restricted",
   "display": "citation only",
   "link": "https://www.britishnewspaperarchive.co.uk/titles/liverpool-journal-of-commerce",
   "counts": {
-   "issues": 128,
-   "pages": 359,
-   "facts": 64429
+   "issues": 180,
+   "pages": 513,
+   "facts": 88624
   }
  },
  {
@@ -121,14 +121,14 @@
   "holder": "British Library, Heritage Made Digital",
   "dates": [
    "1866-04-25",
-   "1866-10-05"
+   "1866-11-30"
   ],
   "licence": "CC BY 4.0",
   "display": "text citation",
   "link": "https://doi.org/10.5281/zenodo.15056046",
   "counts": {
-   "issues": 139,
-   "facts": 3299
+   "issues": 187,
+   "facts": 4026
   }
  },
  {
@@ -136,14 +136,14 @@
   "holder": "British Library, Heritage Made Digital",
   "dates": [
    "1866-04-25",
-   "1866-10-05"
+   "1866-11-30"
   ],
   "licence": "CC BY 4.0",
   "display": "text citation",
   "link": "https://doi.org/10.5281/zenodo.15056046",
   "counts": {
-   "issues": 136,
-   "facts": 1269
+   "issues": 184,
+   "facts": 1644
   }
  },
  {
@@ -151,14 +151,14 @@
   "holder": "Memorial University of Newfoundland, Digital Archives Initiative",
   "dates": [
    "1866-05-02",
-   "1866-09-29"
+   "1866-11-28"
   ],
   "licence": "CC BY-NC-ND 2.5 Canada",
   "display": "citation and link",
   "link": "https://collections.mun.ca/digital/collection/morncourier",
   "counts": {
-   "pages": 95,
-   "facts": 1326
+   "pages": 138,
+   "facts": 1905
   }
  },
  {
@@ -166,14 +166,14 @@
   "holder": "Memorial University of Newfoundland, Digital Archives Initiative",
   "dates": [
    "1866-05-02",
-   "1866-09-26"
+   "1866-11-28"
   ],
   "licence": "CC BY-NC-ND 2.5 Canada",
   "display": "citation and link",
   "link": "https://collections.mun.ca/digital/collection/hgstandard",
   "counts": {
-   "pages": 57,
-   "facts": 672
+   "pages": 78,
+   "facts": 803
   }
  },
  {
@@ -181,14 +181,14 @@
   "holder": "Memorial University of Newfoundland, Digital Archives Initiative",
   "dates": [
    "1866-05-01",
-   "1866-09-29"
+   "1866-11-30"
   ],
   "licence": "CC BY-NC-ND 2.5 Canada",
   "display": "citation and link",
   "link": "https://collections.mun.ca/digital/collection/mchronicle",
   "counts": {
-   "pages": 235,
-   "facts": 1942
+   "pages": 349,
+   "facts": 2864
   }
  },
  {
@@ -196,14 +196,14 @@
   "holder": "Memorial University of Newfoundland, Digital Archives Initiative",
   "dates": [
    "1866-05-02",
-   "1866-09-29"
+   "1866-11-24"
   ],
   "licence": "CC BY-NC-ND 2.5 Canada",
   "display": "citation and link",
   "link": "https://collections.mun.ca/digital/collection/nfldexpress",
   "counts": {
-   "pages": 117,
-   "facts": 1639
+   "pages": 171,
+   "facts": 2219
   }
  },
  {
@@ -211,14 +211,14 @@
   "holder": "Memorial University of Newfoundland, Digital Archives Initiative",
   "dates": [
    "1866-05-03",
-   "1866-09-27"
+   "1866-11-29"
   ],
   "licence": "CC BY-NC-ND 2.5 Canada",
   "display": "citation and link",
   "link": "https://collections.mun.ca/digital/collection/newfoundland",
   "counts": {
-   "pages": 88,
-   "facts": 1075
+   "pages": 124,
+   "facts": 1399
   }
  },
  {
@@ -226,14 +226,14 @@
   "holder": "Memorial University of Newfoundland, Digital Archives Initiative",
   "dates": [
    "1866-05-09",
-   "1866-09-29"
+   "1866-11-17"
   ],
   "licence": "CC BY-NC-ND 2.5 Canada",
   "display": "citation and link",
   "link": "https://collections.mun.ca/digital/collection/the_patriot",
   "counts": {
-   "pages": 21,
-   "facts": 78
+   "pages": 25,
+   "facts": 98
   }
  },
  {
@@ -241,14 +241,14 @@
   "holder": "Memorial University of Newfoundland, Digital Archives Initiative",
   "dates": [
    "1866-05-01",
-   "1866-09-28"
+   "1866-11-30"
   ],
   "licence": "CC BY-NC-ND 2.5 Canada",
   "display": "citation and link",
   "link": "https://collections.mun.ca/digital/collection/publicledger",
   "counts": {
-   "pages": 94,
-   "facts": 530
+   "pages": 135,
+   "facts": 749
   }
  },
  {
@@ -256,14 +256,14 @@
   "holder": "Memorial University of Newfoundland, Digital Archives Initiative",
   "dates": [
    "1866-05-02",
-   "1866-09-25"
+   "1866-11-28"
   ],
   "licence": "CC BY-NC-ND 2.5 Canada",
   "display": "citation and link",
   "link": "https://collections.mun.ca/digital/collection/telegraph",
   "counts": {
-   "pages": 48,
-   "facts": 345
+   "pages": 67,
+   "facts": 453
   }
  },
  {
@@ -271,14 +271,14 @@
   "holder": "Memorial University of Newfoundland, Digital Archives Initiative",
   "dates": [
    "1866-05-02",
-   "1866-09-29"
+   "1866-11-28"
   ],
   "licence": "CC BY-NC-ND 2.5 Canada",
   "display": "citation and link",
   "link": "https://collections.mun.ca/digital/collection/timesgeneral",
   "counts": {
-   "pages": 107,
-   "facts": 1181
+   "pages": 152,
+   "facts": 1702
   }
  },
  {
@@ -292,8 +292,8 @@
   "display": "citation only",
   "link": "https://www.uspcs.org/wp-content/uploads/2014/08/North_Atlantic_Mail_Sailings_1840-75_with_Revisions.pdf",
   "counts": {
-   "facts": 1114,
-   "voyages": 393
+   "facts": 1381,
+   "voyages": 485
   }
  },
  {
@@ -308,7 +308,7 @@
   "link": "https://archive.org/details/HECROS1866",
   "counts": {
    "entries": 26166,
-   "matches": 637
+   "matches": 740
   }
  },
  {
@@ -323,7 +323,7 @@
   "link": "https://research.mysticseaport.org/item/l0237571866/",
   "counts": {
    "entries": 16956,
-   "matches": 1025
+   "matches": 1187
   }
  },
  {
@@ -338,7 +338,7 @@
   "link": "https://archive.org/details/mercantilenavylist1866",
   "counts": {
    "entries": 36758,
-   "matches": 54
+   "matches": 59
   }
  },
  {
@@ -363,7 +363,7 @@
   "display": "image, credited",
   "link": "https://commons.wikimedia.org/",
   "counts": {
-   "images": 31
+   "images": 35
   }
  }
 ]

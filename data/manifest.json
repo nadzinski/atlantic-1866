@@ -2,78 +2,88 @@
  "version": "0.8",
  "synthetic": false,
  "data_status": "complete",
- "note": "From the merged facts DB: the New York Herald, Tribune and Sun, the Washington Evening Star, Lloyd's List (cited, not displayable; all 131 issues, 1 May – 29 September; table rows anchor a voyage unless flagged voyage_anchor = false), the Newfoundland papers (Memorial University of Newfoundland), the London Sun and Express (British Library, Heritage Made Digital) and the Liverpool Daily Post and Journal of Commerce (cited, not displayable), with the Hubbard & Winter mail sailings (status 'unconfirmed' = Hubbard & Winter only). All sources read; one voyage compile across all sources. Reprints of one report in several papers are linked and counted once. SAIL: from the sail model (routes reconstructed from Spoken positions), assembled from the merged facts DB (all papers); Lloyd's List table rows anchor unless flagged voyage_anchor = false. Sail voyages outside New York are mostly one-ended and fade in or out.",
- "built": "2026-11-28T16:37Z",
+ "note": "From the merged facts DB: the New York Herald, Tribune and Sun, the Washington Evening Star, Lloyd's List (cited, not displayable; 184 issues, 1 May – 30 November; table rows anchor a voyage unless flagged voyage_anchor = false), the Newfoundland papers (Memorial University of Newfoundland), the London Sun and Express (British Library, Heritage Made Digital) and the Liverpool Daily Post and Journal of Commerce (cited, not displayable), with the Hubbard & Winter mail sailings (status 'unconfirmed' = Hubbard & Winter only). All sources read; one voyage compile across all sources. Reprints of one report in several papers are linked and counted once. SAIL: from the sail model (routes reconstructed from Spoken positions), assembled from the merged facts DB (all papers); Lloyd's List table rows anchor unless flagged voyage_anchor = false. Sail voyages outside New York are mostly one-ended and fade in or out.",
+ "built": "2026-12-07T02:07Z",
  "story_window": {
   "from": "1866-05-01",
   "to": "1866-08-31"
  },
  "data_window": {
   "from": "1866-05-01",
-  "to": "1866-09-30"
+  "to": "1866-11-30"
  },
  "chunks": [
   {
    "month": "1866-05",
    "file": "voyages-1866-05.json",
-   "voyages": 2627
+   "voyages": 2610
   },
   {
    "month": "1866-06",
    "file": "voyages-1866-06.json",
-   "voyages": 2680
+   "voyages": 2695
   },
   {
    "month": "1866-07",
    "file": "voyages-1866-07.json",
-   "voyages": 2762
+   "voyages": 2815
   },
   {
    "month": "1866-08",
    "file": "voyages-1866-08.json",
-   "voyages": 2521
+   "voyages": 2712
   },
   {
    "month": "1866-09",
    "file": "voyages-1866-09.json",
-   "voyages": 1603
+   "voyages": 2400
+  },
+  {
+   "month": "1866-10",
+   "file": "voyages-1866-10.json",
+   "voyages": 2161
+  },
+  {
+   "month": "1866-11",
+   "file": "voyages-1866-11.json",
+   "voyages": 1557
   }
  ],
  "counts": {
-  "voyages": 6628,
-  "steam": 790,
-  "sail": 5838,
-  "confirmed": 1941,
-  "one_ended": 4565,
-  "unconfirmed": 122,
+  "voyages": 8742,
+  "steam": 1079,
+  "sail": 7663,
+  "confirmed": 2757,
+  "one_ended": 5844,
+  "unconfirmed": 141,
   "featured": 6,
-  "hubbard_winter_only": 5,
-  "fixes": 12884,
-  "outliers": 535,
+  "hubbard_winter_only": 4,
+  "fixes": 18391,
+  "outliers": 739,
   "featured_duplicates_suppressed": 2,
-  "vessels": 4438,
-  "places": 386,
-  "images": 31,
-  "sail_confirmed": 1431,
-  "sail_one_ended": 4292,
-  "sail_unconfirmed": 115,
-  "held_back_land": 1
+  "vessels": 5529,
+  "places": 407,
+  "images": 35,
+  "sail_confirmed": 2057,
+  "sail_one_ended": 5471,
+  "sail_unconfirmed": 135,
+  "held_back_land": 3
  },
  "model": {
   "name": "steam-evidence-routes-gp",
   "version": "2",
   "routes": "evidence corridors fitted to the Spoken positions of 1866, no Maury lanes",
   "prior": {
-   "fleet_speed_kn_westbound": 7.57,
-   "fleet_speed_kn_eastbound": 8.44,
+   "fleet_speed_kn_westbound": 7.41,
+   "fleet_speed_kn_eastbound": 8.32,
    "sd_log_speed": {
-    "line": 0.2053,
-    "linedir": 0.028,
-    "ship": 0.1154,
-    "week": 0.0447,
-    "voyage": 0.1243
+    "line": 0.2198,
+    "linedir": 0.0154,
+    "ship": 0.1101,
+    "week": 0.0519,
+    "voyage": 0.1292
    },
-   "legs": 589
+   "legs": 764
   },
   "inputs": [
    "merged"
@@ -84,10 +94,10 @@
    "routes": "evidence",
    "display_normals": "scale",
    "passage_prior": {
-    "speed_kn_eastbound": 4.4,
-    "speed_kn_westbound": 3.15,
-    "sd_log_speed": 0.228,
-    "passages": 1585
+    "speed_kn_eastbound": 4.21,
+    "speed_kn_westbound": 3.13,
+    "sd_log_speed": 0.234,
+    "passages": 2257
    },
    "q_along_nm2_per_h": 600.0,
    "band": "80% radius, nm",
@@ -96,7 +106,7 @@
    ],
    "data_window": {
     "from": "1866-05-01",
-    "to": "1866-09-30"
+    "to": "1866-11-30"
    }
   }
  }
